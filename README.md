@@ -6,7 +6,7 @@
   <a href="https://github.com/yuskandemir/MaysaPad/releases/download/v1.0.0/MaysaPad-Setup-1.0.0-win-x64.exe"><strong>Download for Windows x64</strong></a><br>
   <a href="https://github.com/yuskandemir/MaysaPad/releases/download/v1.0.0/MaysaPad-1.0.0-win-x64.zip">Portable&nbsp;ZIP</a>
   ·
-  <a href="https://github.com/yuskandemir/MaysaPad/releases/tag/v1.0.0#quick-tour" title="Watch the 56-second walkthrough">4K&nbsp;tour</a>
+  <a href="https://github.com/yuskandemir/MaysaPad/releases/tag/v1.0.0#quick-tour" title="Watch the two-minute setup guide and download the 4K video">Setup&nbsp;&amp;&nbsp;tour&nbsp;(2&nbsp;min)</a>
   ·
   <a href="https://github.com/yuskandemir/MaysaPad/releases/tag/v1.0.0">Release&nbsp;notes</a>
 </p>
