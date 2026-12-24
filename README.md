@@ -1,15 +1,14 @@
 <h1 align="center"><img src="src/Assets/Logo.png" width="42" alt="" align="absmiddle"> MaysaPad</h1>
 
-<p align="center">Play sound clips alongside your voice in games, calls and recordings on Windows.</p>
+<p align="center">A Windows soundboard for games, calls and recordings.</p>
 
 <p align="center">
-  <a href="https://github.com/yuskandemir/MaysaPad/releases/download/v1.0.0/MaysaPad-Setup-1.0.0-win-x64.exe"><strong>Download for Windows x64</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/yuskandemir/MaysaPad/releases/download/v1.0.0/MaysaPad-1.0.0-win-x64.zip">Portable ZIP</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/yuskandemir/MaysaPad/releases/tag/v1.0.0#quick-tour">Watch the 4K tour (56s)</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/yuskandemir/MaysaPad/releases/tag/v1.0.0">Release notes</a>
+  <a href="https://github.com/yuskandemir/MaysaPad/releases/download/v1.0.0/MaysaPad-Setup-1.0.0-win-x64.exe"><strong>Download for Windows x64</strong></a><br>
+  <a href="https://github.com/yuskandemir/MaysaPad/releases/download/v1.0.0/MaysaPad-1.0.0-win-x64.zip">Portable&nbsp;ZIP</a>
+  ·
+  <a href="https://github.com/yuskandemir/MaysaPad/releases/tag/v1.0.0#quick-tour">4K&nbsp;tour&nbsp;(56s)</a>
+  ·
+  <a href="https://github.com/yuskandemir/MaysaPad/releases/tag/v1.0.0">Release&nbsp;notes</a>
 </p>
 
 [![MaysaPad sending the Countdown clip, with a waveform, microphone and mix meters, and example F6 to F8 hotkeys](docs/images/main.png)](https://github.com/yuskandemir/MaysaPad/releases/tag/v1.0.0#quick-tour)
