@@ -1,0 +1,51 @@
+; MaysaPad - USB Audio 1.0 microphone stream effect. No function driver.
+[Version]
+Signature = "$WINDOWS NT$"
+Class = Extension
+ClassGuid = {e2f84ce7-8efa-411c-aa69-97454ca4cb57}
+ExtensionId = {3638dd51-5b92-429e-aa67-3bc92d563516}
+Provider = %Vendor%
+DriverVer = 12/23/2026,0.5.0.0
+CatalogFile = MaysaPadMic.cat
+PnpLockdown = 1
+
+[Manufacturer]
+%Vendor% = Models,NTamd64.10.0...26100
+
+[Models.NTamd64.10.0...26100]
+%Description% = Microphone,USB\VID_0D8C&PID_0012&REV_0100&MI_00
+
+[Microphone.NT]
+
+[Microphone.NT.Components]
+AddComponent = MaysaPadMic,,MicComponent
+
+[MicComponent]
+ComponentIDs = VEN_MAYS&CID_MAYSAPADMIC
+
+; wdma_usb.inf, USBAudio.Interfaces. The same GLOBAL filter serves render
+; and capture. Restrict the association to the microphone pin category.
+[Microphone.NT.Interfaces]
+AddInterface = %KSCATEGORY_AUDIO%,"GLOBAL",MicrophoneInterface
+
+[MicrophoneInterface]
+AddReg = MicrophoneSfx
+
+; Do not overwrite existing values. Leave MSFX, MFX, EFX and endpoint
+; defaults untouched. Preflight also requires an unused FX store.
+[MicrophoneSfx]
+HKR,"FX\0",%Association%,0x00000002,%MicrophoneNode%
+HKR,"FX\0",%StreamEffect%,0x00000002,%MicClsid%
+HKR,"FX\0",%StreamModes%,0x00010002,%DefaultMode%,%CommunicationsMode%
+
+[Strings]
+Vendor = "MaysaPad"
+Description = "MaysaPad USB Microphone Extension"
+KSCATEGORY_AUDIO = "{6994AD04-93EF-11D0-A3CC-00A0C9223196}"
+MicrophoneNode = "{DFF21BE1-F70F-11D0-B917-00A0C9223196}"
+Association = "{D04E05A6-594B-4FB6-A80D-01AF5EED7D1D},0"
+StreamEffect = "{D04E05A6-594B-4FB6-A80D-01AF5EED7D1D},5"
+StreamModes = "{D3993A3F-99C2-4402-B5EC-A92A0367664B},5"
+MicClsid = "{673266D4-15B4-4172-9EF8-0571C19B26AF}"
+DefaultMode = "{C18E2F7E-933D-4965-B7D1-1EEF228D2AF3}"
+CommunicationsMode = "{98951333-B9CD-48B1-A0A3-FF40682D73F7}"

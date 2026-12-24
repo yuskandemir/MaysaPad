@@ -1,0 +1,17 @@
+MaysaPad 1.0.0 • Windows x64
+
+MaysaPad contributors, MIT. MaysaPad.txt
+NAudio 2.2.1 and components, © Mark Heath 2023, MIT. NAudio.txt
+Microsoft .NET and Windows Desktop 10.0.16, MIT. DotNet.txt, Desktop.txt and DotNet-ThirdParty.txt
+Microsoft.Data.Sqlite.Core 10.0.13, © Microsoft Corporation. MIT. DotNet.txt
+SQLitePCLRaw.core 2.1.13 and SQLitePCLRaw.provider.winsqlite3 2.1.11, Copyright 2014-2024 SourceGear, LLC. Apache-2.0.txt
+
+FFmpeg 8.1, LGPLv3 or later, FFmpeg-Builds.
+See FFmpeg.txt, FFmpeg-Build.txt, FFmpeg-LGPL-3.0.txt and FFmpeg-GPL-3.0.txt.
+Source and build information accompany this release in MaysaPad-1.0.0-ffmpeg.zip.
+https://ffmpeg.org/
+
+VB-CABLE is separate donationware from VB-Audio Software.
+The installer offers the original Windows driver. The portable ZIP omits it.
+https://www.vb-cable.com/
+https://vb-audio.com/Services/licensing.htm

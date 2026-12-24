@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="ActiveSessionChanged" xml:space="preserve"><value>Etkin oturum değişti.</value></data>
+  <data name="Add" xml:space="preserve"><value>Ekle</value></data>
+  <data name="AddClips" xml:space="preserve"><value>Ses ekle</value></data>
+  <data name="AddFavorite" xml:space="preserve"><value>Favoriye ekle</value></data>
+  <data name="AddFileFailed" xml:space="preserve"><value>“{0}” eklenemedi. {1}</value></data>
+  <data name="AllFilesFilter" xml:space="preserve"><value>|Tüm dosyalar|*.*</value></data>
+  <data name="AnyKey" xml:space="preserve"><value>Herhangi bir tuş</value></data>
+  <data name="AssignHotkey" xml:space="preserve"><value>Kısayol ata</value></data>
+  <data name="Audio" xml:space="preserve"><value>Ses</value></data>
+  <data name="AudioDeviceLost" xml:space="preserve"><value>Ses aygıtı bağlantısı kesildi. İletim durdu. Aygıtları yeniden seç.</value></data>
+  <data name="AudioFilter" xml:space="preserve"><value>|Ses dosyaları|</value></data>
+  <data name="AudioIncomplete" xml:space="preserve"><value>Ses verisi eksik.</value></data>
+  <data name="AudioSettings" xml:space="preserve"><value>Ses ayarları</value></data>
+  <data name="AudioTooLong" xml:space="preserve"><value>Ses çok uzun.</value></data>
+  <data name="AudioVideoFilter" xml:space="preserve"><value>Ses ve video dosyaları|</value></data>
+  <data name="AutoSwitch" xml:space="preserve"><value>Ses aygıtlarını otomatik ayarla</value></data>
+  <data name="AutoSwitchDetails" xml:space="preserve"><value>VB-CABLE ile iletim açılınca Windows’un mikrofonu değişir. İletim durunca önceki seçimine döner.</value></data>
+  <data name="AvoidDesktopAudio" xml:space="preserve"><value>Windows’ta ses ve iletişim çıkışı olarak kulaklığını seç. Aksi hâlde masaüstü sesi de iletilebilir.</value></data>
+  <data name="Back" xml:space="preserve"><value>Geri</value></data>
+  <data name="BlockedKey" xml:space="preserve"><value> kullanılamıyor. Başka bir kısayol seç.</value></data>
+  <data name="CableInstallHint" xml:space="preserve"><value>VB-CABLE görünmüyor. Yeni kurduysan Windows’u yeniden başlat.</value></data>
+  <data name="CableMissing" xml:space="preserve"><value>VB-CABLE bulunamadı</value></data>
+  <data name="CableSetup" xml:space="preserve"><value>VB-CABLE kurulumu</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Vazgeç</value></data>
+  <data name="CancelAdding" xml:space="preserve"><value>Eklemeyi iptal et</value></data>
+  <data name="CancelAddingMany" xml:space="preserve"><value>Eklemeyi iptal et ({0} / {1})</value></data>
+  <data name="CancelAndClose" xml:space="preserve"><value>Yeniden başlatmayı iptal et ve kapat</value></data>
+  <data name="CancelImport" xml:space="preserve"><value>İptal</value></data>
+  <data name="CancelMix" xml:space="preserve"><value>İletim hazırlığını iptal et</value></data>
+  <data name="CancelRestart" xml:space="preserve"><value>Yeniden başlatmayı iptal et</value></data>
+  <data name="CancelRestartHelp" xml:space="preserve"><value>Yeniden başlatmayı iptal etmek için herhangi bir tuşa bas.</value></data>
+  <data name="Channels" xml:space="preserve"><value>Kanallar</value></data>
+  <data name="CheckAudioFormat" xml:space="preserve"><value>Ses biçimini kontrol et.</value></data>
+  <data name="CheckExtension" xml:space="preserve"><value>Mikrofon eklentisinin bu aygıtla uyumluluğunu denetle</value></data>
+  <data name="CheckFileAccess" xml:space="preserve"><value>Dosyayı veya yazma iznini kontrol et.</value></data>
+  <data name="CheckNoDevices" xml:space="preserve"><value>Doğrulama sırasında ses aygıtı açılmaz.</value></data>
+  <data name="ChooseCableEnds" xml:space="preserve"><value>Burada CABLE Input, oyun ve kayıtta CABLE Output.</value></data>
+  <data name="ChooseConnectedCable" xml:space="preserve"><value>Bağlı bir sanal çıkış seç veya listeyi yenile.</value></data>
+  <data name="ChooseFiles" xml:space="preserve"><value>Dosya seç</value></data>
+  <data name="ChooseFilesInFolder" xml:space="preserve"><value>Klasörün içindeki ses dosyalarını seç.</value></data>
+  <data name="ChooseMicSettings" xml:space="preserve"><value>Ayarlar’dan bir mikrofon seç.</value></data>
+  <data name="ChooseOtherOutput" xml:space="preserve"><value>Oyun ve kayıtta aynı kablonun Output ucunu seç.</value></data>
+  <data name="ClearHotkey" xml:space="preserve"><value>Kısayolu kaldır</value></data>
+  <data name="ClearSearch" xml:space="preserve"><value>Aramayı temizle</value></data>
+  <data name="ClearSend" xml:space="preserve"><value>Gönderme kısayolunu kaldır</value></data>
+  <data name="ClearStop" xml:space="preserve"><value>Durdurma kısayolunu kaldır</value></data>
+  <data name="ClipAdded" xml:space="preserve"><value>Ses eklendi.</value></data>
+  <data name="ClipAlreadyInLibrary" xml:space="preserve"><value>Bu ses zaten kütüphanede.</value></data>
+  <data name="ClipLevel" xml:space="preserve"><value>Klip ses düzeyi</value></data>
+  <data name="ClipMenu" xml:space="preserve"><value>Klip menüsü</value></data>
+  <data name="ClipName" xml:space="preserve"><value>Klip adı</value></data>
+  <data name="ClipTooLong" xml:space="preserve"><value>En fazla 5 dakikalık bir ses seç.</value></data>
+  <data name="ClipboardUnavailable" xml:space="preserve"><value>Pano şu anda kullanılamıyor.</value></data>
+  <data name="Clips" xml:space="preserve"><value>Sesler</value></data>
+  <data name="ClipsAdded" xml:space="preserve"><value>{0} ses eklendi.</value></data>
+  <data name="Close" xml:space="preserve"><value>Kapat</value></data>
+  <data name="CloseKey" xml:space="preserve"><value>Kapat (Esc)</value></data>
+  <data name="CloseOlderVersion" xml:space="preserve"><value>Önceki MaysaPad sürümü hâlâ açık. Sistem tepsisinde MaysaPad simgesine sağ tıklayıp “Tamamen çık” seçeneğini kullan. Ardından yeniden dene.</value></data>
+  <data name="Copy" xml:space="preserve"><value>Kopyala</value></data>
+  <data name="Countdown" xml:space="preserve"><value>Geri sayım</value></data>
+  <data name="Cut" xml:space="preserve"><value>Kes</value></data>
+  <data name="DecodeFailed" xml:space="preserve"><value>Ses okunamadı. Dosya bozuk, korumalı veya desteklenmeyen bir biçimde olabilir.</value></data>
+  <data name="DecoderMissing" xml:space="preserve"><value>Ses çözücü pakette bulunamadı.</value></data>
+  <data name="DecoderRunFailed" xml:space="preserve"><value>Ses çözücü çalıştırılamadı. Uygulama izinlerini kontrol et.</value></data>
+  <data name="DecoderStartFailed" xml:space="preserve"><value>Ses çözücü başlatılamadı.</value></data>
+  <data name="DecoderTimeout" xml:space="preserve"><value>Ses dosyası zamanında çözülemedi.</value></data>
+  <data name="DecoderVerificationFailed" xml:space="preserve"><value>Ses çözücü doğrulanamadı.</value></data>
+  <data name="DesktopAudioRisk" xml:space="preserve"><value>Masaüstü sesi karşıya gidebilir. Windows’ta hem ses hem iletişim çıkışı için kulaklığını seç.</value></data>
+  <data name="DeviceReadFailed" xml:space="preserve"><value>Aygıtlar okunamadı. Windows ses ayarlarını kontrol edip listeyi yenile.</value></data>
+  <data name="DeviceUnplugged" xml:space="preserve"><value>Seçilen aygıt çıkarıldı. İletim durdu.</value></data>
+  <data name="Devices" xml:space="preserve"><value>Ses aygıtları</value></data>
+  <data name="DirectMic" xml:space="preserve"><value>Doğrudan mikrofon</value></data>
+  <data name="DirectNotReady" xml:space="preserve"><value>Doğrudan gönderim hazır değil. Ayarlar’dan mikrofonu kontrol et.</value></data>
+  <data name="DirectStreamLost" xml:space="preserve"><value>Mikrofon akışı kesildi. Gönderim durdu.</value></data>
+  <data name="Disconnected" xml:space="preserve"><value>Seçili aygıt bağlı değil</value></data>
+  <data name="DropFiles" xml:space="preserve"><value>Dosyaları buraya bırak</value></data>
+  <data name="DropHere" xml:space="preserve"><value>Ses dosyalarını buraya sürükle</value></data>
+  <data name="DuplicateKey" xml:space="preserve"><value> iki kez atanamaz.</value></data>
+  <data name="Duplicates" xml:space="preserve"><value>{0} ses zaten kütüphanedeydi.</value></data>
+  <data name="EditClip" xml:space="preserve"><value>Klibi düzenle</value></data>
+  <data name="EmptyAudio" xml:space="preserve"><value>Ses boş.</value></data>
+  <data name="EmptyFile" xml:space="preserve"><value>Dosya boş.</value></data>
+  <data name="EnableSending" xml:space="preserve"><value>Klip göndermeyi yeniden etkinleştir</value></data>
+  <data name="Encoding" xml:space="preserve"><value>Kodlama</value></data>
+  <data name="EnhancementsDisabled" xml:space="preserve"><value>Bu mikrofonun ses iyileştirmeleri kapalı.</value></data>
+  <data name="EnterName" xml:space="preserve"><value>Klip adını yaz.</value></data>
+  <data name="EstimatedDuration" xml:space="preserve"><value>Hesaplanan süre   </value></data>
+  <data name="ExtensionMissing" xml:space="preserve"><value>Bu mikrofonda MaysaPad eklentisi kurulu değil.</value></data>
+  <data name="FailedImports" xml:space="preserve"><value>{0} dosya eklenemedi.</value></data>
+  <data name="Favorite" xml:space="preserve"><value>Favori</value></data>
+  <data name="Favorites" xml:space="preserve"><value>Favoriler</value></data>
+  <data name="FindingCable" xml:space="preserve"><value>Sanal çıkış aranıyor…</value></data>
+  <data name="FindingMic" xml:space="preserve"><value>Mikrofon aranıyor…</value></data>
+  <data name="FindingPlayback" xml:space="preserve"><value>Çıkış aranıyor…</value></data>
+  <data name="Finish" xml:space="preserve"><value>Bitir</value></data>
+  <data name="Float32BE" xml:space="preserve"><value>32 bit kayan nokta (BE)</value></data>
+  <data name="Float32LE" xml:space="preserve"><value>32 bit kayan nokta (LE)</value></data>
+  <data name="Float64BE" xml:space="preserve"><value>64 bit kayan nokta (BE)</value></data>
+  <data name="Float64LE" xml:space="preserve"><value>64 bit kayan nokta (LE)</value></data>
+  <data name="FourChannels" xml:space="preserve"><value>4 kanal</value></data>
+  <data name="Gain" xml:space="preserve"><value>Düzey</value></data>
+  <data name="GameOrRecorder" xml:space="preserve"><value>Oyun veya kayıt</value></data>
+  <data name="GetStarted" xml:space="preserve"><value>Başlayalım</value></data>
+  <data name="Headphones" xml:space="preserve"><value>Kulaklık veya hoparlör</value></data>
+  <data name="HeadphonesLost" xml:space="preserve"><value>Kulaklık bağlantısı kesildi. Yerel dinleme durdu.</value></data>
+  <data name="Hotkey" xml:space="preserve"><value>Kısayol</value></data>
+  <data name="HotkeyExample" xml:space="preserve"><value>F5 veya Ctrl + 1 gibi bir kısayol gir.</value></data>
+  <data name="HotkeysEnabled" xml:space="preserve"><value>Klip kısayolları etkin.</value></data>
+  <data name="HotkeysPaused" xml:space="preserve"><value>Klip kısayolları duraklatıldı.</value></data>
+  <data name="HotkeysPausedReason" xml:space="preserve"><value>Klip kısayolları duraklatıldı. </value></data>
+  <data name="ImportCanceled" xml:space="preserve"><value>Ekleme iptal edildi.</value></data>
+  <data name="InvalidClip" xml:space="preserve"><value>Geçersiz ses kaydı.</value></data>
+  <data name="InvalidHotkey" xml:space="preserve"><value>Bu tuş kullanılamıyor. Başka bir kısayol seç.</value></data>
+  <data name="KeepGameDefault" xml:space="preserve"><value>Oyunda mikrofonu Varsayılan olarak bırak.</value></data>
+  <data name="KeepMixBody" xml:space="preserve"><value>Açık bırakırsan pencere gizlendiğinde de mikrofon ve klipler sanal hatta iletilebilir.</value></data>
+  <data name="KeepMixTitle" xml:space="preserve"><value>Tepside iletim devam etsin mi?</value></data>
+  <data name="KeepRunning" xml:space="preserve"><value>Açık bırak</value></data>
+  <data name="KeyUnavailable" xml:space="preserve"><value>
+Kısayol kullanılamıyor.</value></data>
+  <data name="Language" xml:space="preserve"><value>Dil</value></data>
+  <data name="LanguageHelp" xml:space="preserve"><value>Görüntüleme dili</value></data>
+  <data name="LargeFile" xml:space="preserve"><value>Dosya 128 MB sınırını aşıyor.</value></data>
+  <data name="LeftArrow" xml:space="preserve"><value>Sol ok</value></data>
+  <data name="Level" xml:space="preserve"><value>Ses düzeyi</value></data>
+  <data name="LevelUp" xml:space="preserve"><value>Seviye atla</value></data>
+  <data name="LocalPlayback" xml:space="preserve"><value>Yerel dinleme aygıtı</value></data>
+  <data name="LockClips" xml:space="preserve"><value>Klipleri kilitle</value></data>
+  <data name="LockKeyHint" xml:space="preserve"><value>{0} klipleri kilitler. Mikrofonunu susturmaz.</value></data>
+  <data name="LockNotSaved" xml:space="preserve"><value>Kilit değişikliği yalnızca bu oturumda geçerli.</value></data>
+  <data name="ManualRouteRequired" xml:space="preserve"><value>Windows mikrofonu değiştirilemedi. Oyunda veya kayıtta kablonun Output ucunu seç.</value></data>
+  <data name="Maximize" xml:space="preserve"><value>Büyüt / Geri yükle</value></data>
+  <data name="MenuFavorite" xml:space="preserve"><value>Favorilere ekle</value></data>
+  <data name="Meters" xml:space="preserve"><value>Mikrofon ve sanal çıkış düzeyleri</value></data>
+  <data name="MicCheckFailed" xml:space="preserve"><value>Mikrofon bağlantısı doğrulanamadı.</value></data>
+  <data name="MicLevel" xml:space="preserve"><value>Mikrofon düzeyi</value></data>
+  <data name="MicMeter" xml:space="preserve"><value>MİK</value></data>
+  <data name="MicMissing" xml:space="preserve"><value>Mikrofon bulunamadı</value></data>
+  <data name="MicMuted" xml:space="preserve"><value>Mikrofon sessizde.</value></data>
+  <data name="MicPermissions" xml:space="preserve"><value>Mikrofon izinleri</value></data>
+  <data name="MicRemoved" xml:space="preserve"><value>Mikrofon çıkarıldı.</value></data>
+  <data name="MicUnplugged" xml:space="preserve"><value>Mikrofon çıkarıldı. Gönderim durdu.</value></data>
+  <data name="Microphone" xml:space="preserve"><value>Mikrofon</value></data>
+  <data name="Minimize" xml:space="preserve"><value>Küçült</value></data>
+  <data name="MinimizeToTray" xml:space="preserve"><value>Kapatınca sistem tepsisine küçült</value></data>
+  <data name="MismatchedAudioSize" xml:space="preserve"><value>Dosya boyutu bu biçime uymuyor.</value></data>
+  <data name="MixMeter" xml:space="preserve"><value>HAT</value></data>
+  <data name="Monitor" xml:space="preserve"><value>Gönderdiğim klipleri ben de duyayım</value></data>
+  <data name="Mute" xml:space="preserve"><value>Mikrofonu sustur</value></data>
+  <data name="Muted" xml:space="preserve"><value>Sessizde</value></data>
+  <data name="Next" xml:space="preserve"><value>İleri</value></data>
+  <data name="NextTrack" xml:space="preserve"><value>Sonraki</value></data>
+  <data name="NoAudioTrack" xml:space="preserve"><value>Dosyada ses parçası yok.</value></data>
+  <data name="NoClipMatch" xml:space="preserve"><value>Eşleşen ses yok</value></data>
+  <data name="NoDirectStream" xml:space="preserve"><value>Mikrofon akışı bulunamadı. Oyunda aynı mikrofonu aç.</value></data>
+  <data name="NoFavoriteMatch" xml:space="preserve"><value>Favorilerde eşleşen ses yok</value></data>
+  <data name="NoFavorites" xml:space="preserve"><value>Favorilerin burada görünecek</value></data>
+  <data name="NoFolders" xml:space="preserve"><value>Klasör eklenemiyor</value></data>
+  <data name="NoMuteOnLock" xml:space="preserve"><value>Klip kilidi mikrofonunu susturmaz.</value></data>
+  <data name="NoReadableAudio" xml:space="preserve"><value>Dosyada okunabilen bir ses bulunamadı.</value></data>
+  <data name="Notification" xml:space="preserve"><value>Bildirim</value></data>
+  <data name="OpenAudioFailed" xml:space="preserve"><value>Ses açılamadı. Dosyayı kontrol edip yeniden ekle.</value></data>
+  <data name="OpenLinkFailed" xml:space="preserve"><value>Bağlantı açılamadı. </value></data>
+  <data name="OutputChanged" xml:space="preserve"><value>Windows ses çıkışı değişti.</value></data>
+  <data name="Paste" xml:space="preserve"><value>Yapıştır</value></data>
+  <data name="PauseHotkeys" xml:space="preserve"><value>Klip kısayollarını duraklat</value></data>
+  <data name="PhysicalMic" xml:space="preserve"><value>Fiziksel mikrofon</value></data>
+  <data name="PlayPause" xml:space="preserve"><value>Çal / Dur</value></data>
+  <data name="Playback" xml:space="preserve"><value>Dinleme</value></data>
+  <data name="PlaybackMissing" xml:space="preserve"><value>Dinleme aygıtı bulunamadı</value></data>
+  <data name="Preferences" xml:space="preserve"><value>Kısayollar ve davranış</value></data>
+  <data name="PressKeys" xml:space="preserve"><value>Tuşlara bas…</value></data>
+  <data name="PressToCancel" xml:space="preserve"><value>İptal için herhangi bir tuşa bas.</value></data>
+  <data name="PreventCablePreview" xml:space="preserve"><value>Önizleme sanal hatta gönderilemez.</value></data>
+  <data name="Preview" xml:space="preserve"><value>Dinle</value></data>
+  <data name="PreviewClip" xml:space="preserve"><value>Klibi dinle</value></data>
+  <data name="PreviewOutputFailed" xml:space="preserve"><value>Dinleme çıkışı açılamadı. Ses aygıtını kontrol et.</value></data>
+  <data name="PreviewPrefix" xml:space="preserve"><value>Dinle · </value></data>
+  <data name="Previewing" xml:space="preserve"><value>Dinleniyor</value></data>
+  <data name="PreviousTrack" xml:space="preserve"><value>Önceki</value></data>
+  <data name="QuitApp" xml:space="preserve"><value>Tamamen çık</value></data>
+  <data name="QuitMixAuto" xml:space="preserve"><value>İletim duracak. MaysaPad’in değiştirdiği mikrofon seçimi geri alınacak.</value></data>
+  <data name="QuitMixManual" xml:space="preserve"><value>İletim duracak. Konuşmaya devam etmek için oyun veya görüşme uygulamasında mikrofonunu yeniden seç.</value></data>
+  <data name="QuitTitle" xml:space="preserve"><value>MaysaPad kapatılsın mı?</value></data>
+  <data name="RawAudio" xml:space="preserve"><value>Ham ses biçimi</value></data>
+  <data name="RawFilter" xml:space="preserve"><value>|Ham ses dosyaları|</value></data>
+  <data name="ReadFailed" xml:space="preserve"><value>Ses okunamadı.</value></data>
+  <data name="ReadFileFailed" xml:space="preserve"><value>“{0}” okunamadı.</value></data>
+  <data name="ReadingDevices" xml:space="preserve"><value>Windows ses aygıtları okunuyor…</value></data>
+  <data name="RecheckMic" xml:space="preserve"><value>Seçili mikrofonun eklentisini yeniden denetle</value></data>
+  <data name="ReconnectFailed" xml:space="preserve"><value> Önceki mikrofon bağlantısı da kurulamadı.</value></data>
+  <data name="RefreshDevices" xml:space="preserve"><value>Aygıtları yenile</value></data>
+  <data name="ReleaseToImport" xml:space="preserve"><value>Sesi eklemek için bırak</value></data>
+  <data name="ReleaseToImportMany" xml:space="preserve"><value>{0} dosyayı eklemek için bırak</value></data>
+  <data name="Remove" xml:space="preserve"><value>Kaldır</value></data>
+  <data name="RemoveClipFailed" xml:space="preserve"><value>Ses kaldırılamadı.</value></data>
+  <data name="RemoveClipHint" xml:space="preserve"><value>Yalnızca MaysaPad’deki kopya silinecek.</value></data>
+  <data name="RemoveClipTitle" xml:space="preserve"><value>Klip kaldırılsın mı?</value></data>
+  <data name="RemoveFavorite" xml:space="preserve"><value>Favorilerden çıkar</value></data>
+  <data name="RemoveLockKey" xml:space="preserve"><value>Klip kilidi kısayolunu kaldır</value></data>
+  <data name="RemoveStopMixKey" xml:space="preserve"><value>İletimi kesme kısayolunu kaldır</value></data>
+  <data name="ReservedHotkey" xml:space="preserve"><value>Bu kısayol MaysaPad tarafından kullanılıyor.</value></data>
+  <data name="ReservedKey" xml:space="preserve"><value> MaysaPad içinde kullanılıyor. Başka bir kısayol seç.</value></data>
+  <data name="RestartBody" xml:space="preserve"><value>VB-CABLE kuruldu. Kaydetmediğin değişiklikler varsa şimdi iptal et, dosyalarını kaydet ve bilgisayarını daha sonra yeniden başlat.</value></data>
+  <data name="RestartHeading" xml:space="preserve"><value>Windows yeniden başlatılacak</value></data>
+  <data name="RestartRemaining" xml:space="preserve"><value>Yeniden başlatmaya kalan süre</value></data>
+  <data name="RestartTitle" xml:space="preserve"><value>MaysaPad · Windows yeniden başlatılacak</value></data>
+  <data name="RestoreFailed" xml:space="preserve"><value>Önceki mikrofon geri yüklenemedi. Windows ses ayarlarından mikrofonunu seç.</value></data>
+  <data name="RestoreMicHint" xml:space="preserve"><value>
+Windows önceki mikrofonuna döner. Konuşman duyulabilir.</value></data>
+  <data name="RestoreMissing" xml:space="preserve"><value>Önceki aygıtlardan biri bulunamadı. Windows ses ayarlarını kontrol et.</value></data>
+  <data name="ResumeHotkeys" xml:space="preserve"><value>Klip kısayollarını etkinleştir</value></data>
+  <data name="Retry" xml:space="preserve"><value>Yeniden dene</value></data>
+  <data name="RetryHotkeys" xml:space="preserve"><value>Klip kısayollarını yeniden dene
+</value></data>
+  <data name="RightArrow" xml:space="preserve"><value>Sağ ok, Enter</value></data>
+  <data name="RouteWarning" xml:space="preserve"><value>Kaydetmek için Ses aygıtları bölümünden uygun bir mikrofon veya VB-CABLE seç.</value></data>
+  <data name="Routing" xml:space="preserve"><value>Gönderim yöntemi</value></data>
+  <data name="RunningInTray" xml:space="preserve"><value>Uygulama tepside.</value></data>
+  <data name="SampleClip" xml:space="preserve"><value>Örnek klip</value></data>
+  <data name="SampleRate" xml:space="preserve"><value>Örnekleme hızı</value></data>
+  <data name="Save" xml:space="preserve"><value>Kaydet</value></data>
+  <data name="SaveClipFailed" xml:space="preserve"><value>Klip kaydedilemedi.</value></data>
+  <data name="SaveFailed" xml:space="preserve"><value>Değişiklik kaydedilemedi. Disk alanını ve izinleri kontrol et.</value></data>
+  <data name="Search" xml:space="preserve"><value>Ses ara</value></data>
+  <data name="Second" xml:space="preserve"><value>saniye</value></data>
+  <data name="Seconds" xml:space="preserve"><value>saniye</value></data>
+  <data name="SelectActiveOutput" xml:space="preserve"><value>Dinlemek için etkin bir kulaklık veya hoparlör seç.</value></data>
+  <data name="SelectAll" xml:space="preserve"><value>Tümünü seç</value></data>
+  <data name="SelectCableInput" xml:space="preserve"><value>Sanal çıkış için VB-CABLE girişini seç.</value></data>
+  <data name="SelectConnectedMic" xml:space="preserve"><value>Bağlı bir mikrofon seç veya aygıtları yenile.</value></data>
+  <data name="SelectMicInGame" xml:space="preserve"><value>Oyunda ve Ses Kaydedici’de bu mikrofonu seç.</value></data>
+  <data name="SelectPhysicalMic" xml:space="preserve"><value>Fiziksel bir mikrofon seç.</value></data>
+  <data name="SelectRealOutput" xml:space="preserve"><value>Dinleme için fiziksel kulaklık veya hoparlör seç.</value></data>
+  <data name="SelectSafePlayback" xml:space="preserve"><value>Sesini güvenle göndermek için Windows çıkışını kulaklık veya hoparlör yap.</value></data>
+  <data name="SelectedVolume" xml:space="preserve"><value>Seçili klip düzeyi</value></data>
+  <data name="Send" xml:space="preserve"><value>Gönder</value></data>
+  <data name="SendHotkey" xml:space="preserve"><value>Gönderme kısayolu</value></data>
+  <data name="SendPrefix" xml:space="preserve"><value>Gönder · </value></data>
+  <data name="SendToCable" xml:space="preserve"><value>Mikrofonunu ve klipleri sanal kabloya gönder</value></data>
+  <data name="SendWithMic" xml:space="preserve"><value>Seçili sesi mikrofonla gönder</value></data>
+  <data name="Sending" xml:space="preserve"><value>Gönderiliyor</value></data>
+  <data name="SeparateStopLock" xml:space="preserve"><value>Durdurma ve kilitleme için farklı kısayollar seç.</value></data>
+  <data name="SeparateStopMix" xml:space="preserve"><value>Durdurma ve acil kesme için farklı kısayollar seç.</value></data>
+  <data name="SessionChanged" xml:space="preserve"><value>Oturum değişti. Gönderim durdu.</value></data>
+  <data name="SessionLocked" xml:space="preserve"><value>Oturum kapalıyken klip gönderilemez.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Ayarlar</value></data>
+  <data name="SettingsSaveFailed" xml:space="preserve"><value>Ayarlar kaydedilemedi.</value></data>
+  <data name="ShowAllClips" xml:space="preserve"><value>Tüm sesleri göster</value></data>
+  <data name="ShowApp" xml:space="preserve"><value>MaysaPad’i göster</value></data>
+  <data name="Signed8" xml:space="preserve"><value>8 bit PCM, işaretli</value></data>
+  <data name="SingleSkipped" xml:space="preserve"><value>Bir dosya atlandı.</value></data>
+  <data name="Skip" xml:space="preserve"><value>Atla</value></data>
+  <data name="SkipFolders" xml:space="preserve"><value>Klasörler atlanacak.</value></data>
+  <data name="SkipTour" xml:space="preserve"><value>Turu atla</value></data>
+  <data name="Skipped" xml:space="preserve"><value>{0} dosya atlandı.</value></data>
+  <data name="SleepStopped" xml:space="preserve"><value>Uyku modunda gönderim durdu.</value></data>
+  <data name="SpaceKey" xml:space="preserve"><value>Boşluk</value></data>
+  <data name="StartMix" xml:space="preserve"><value>İletimi aç</value></data>
+  <data name="StartMixAutomatic" xml:space="preserve"><value>İletimi aç ve Windows mikrofonunu geçici olarak CABLE Output yap</value></data>
+  <data name="StartMixFailed" xml:space="preserve"><value>İletim açılamadı. Mikrofon iznini ve ses aygıtlarını kontrol et.</value></data>
+  <data name="StartMixFirst" xml:space="preserve"><value>Önce iletimi aç.</value></data>
+  <data name="StartMixManual" xml:space="preserve"><value>Mikrofon ve klipleri sanal hatta gönder</value></data>
+  <data name="StartMixToSend" xml:space="preserve"><value>Göndermek için önce “İletimi aç” düğmesine bas.</value></data>
+  <data name="StartTime" xml:space="preserve"><value>0:00,00</value></data>
+  <data name="StartTour" xml:space="preserve"><value>Tanıtım turunu başlat</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>Uygulama başlatılamadı. </value></data>
+  <data name="StillSending" xml:space="preserve"><value>İletim sürüyor.</value></data>
+  <data name="Stop" xml:space="preserve"><value>Durdur</value></data>
+  <data name="StopAndMinimize" xml:space="preserve"><value>Kes ve küçült</value></data>
+  <data name="StopAndOpen" xml:space="preserve"><value>Durdur ve aç</value></data>
+  <data name="StopBeforeSettings" xml:space="preserve"><value>Aygıtları değiştirmek için önce iletim duracak.</value></data>
+  <data name="StopClip" xml:space="preserve"><value>Klibi durdur</value></data>
+  <data name="StopClips" xml:space="preserve"><value>Klipleri durdur</value></data>
+  <data name="StopClipsHint" xml:space="preserve"><value>
+Klipleri durdurur. Mikrofonunu susturmaz.</value></data>
+  <data name="StopListening" xml:space="preserve"><value>Dinlemeyi durdur</value></data>
+  <data name="StopMix" xml:space="preserve"><value>İletimi kapat</value></data>
+  <data name="StopPreview" xml:space="preserve"><value>Önizlemeyi durdur</value></data>
+  <data name="ToggleMic" xml:space="preserve"><value>Mikrofonu sustur / aç</value></data>
+  <data name="Tour" xml:space="preserve"><value>Tanıtım turu</value></data>
+  <data name="TourAfterImport" xml:space="preserve"><value>Tur için dosya ekleme işleminin bitmesini bekle.</value></data>
+  <data name="TourAutoDevices" xml:space="preserve"><value>MaysaPad mikrofonunu ve kulaklığını otomatik seçer. Farklı bir aygıt kullanmak için *Ayarlar*’ı aç.</value></data>
+  <data name="TourBackground" xml:space="preserve"><value>Arka planda kullan</value></data>
+  <data name="TourBackgroundBody" xml:space="preserve"><value>Pencereyi kapatırken *Açık bırak* ile iletimi sürdür. Çıkmak için sistem tepsisindeki simgeye sağ tıkla ve *Tamamen çık*’ı seç.</value></data>
+  <data name="TourCheckOutput" xml:space="preserve"><value>Sanal çıkışı kontrol et</value></data>
+  <data name="TourChooseDevices" xml:space="preserve"><value>Dişli simgesinden *Ayarlar*’ı aç. Mikrofonunu ve kulaklığını seç. Sanal çıkışı </value></data>
+  <data name="TourDevices" xml:space="preserve"><value>Ses aygıtların</value></data>
+  <data name="TourDirectBody" xml:space="preserve"><value>Doğrudan modda bu düğme klip gönderimini kontrol eder. Kilit açıkken uyumlu bir mikrofon bağlantısı gerekir.</value></data>
+  <data name="TourDirectDevices" xml:space="preserve"><value>Ayarlar’da uyumlu mikrofonunu ve dinleme aygıtını seç. Gerekli bileşen yoksa *VB-CABLE*’ı kullan.</value></data>
+  <data name="TourDirectGame" xml:space="preserve"><value>Oyunda da aynı fiziksel mikrofonu seç. Doğrudan mod yalnızca uyumlu mikrofon akışlarında çalışır.</value></data>
+  <data name="TourDirectTitle" xml:space="preserve"><value>Kliplerini kontrol et</value></data>
+  <data name="TourFixOutput" xml:space="preserve"><value>Aygıt uyarısını giderip listeyi yenile. Burada *CABLE Input*, oyunun veya kayıt uygulamanın mikrofonunda *CABLE Output* seçili olmalı.</value></data>
+  <data name="TourGameAuto" xml:space="preserve"><value>Giriş aygıtını *Varsayılan* olarak bırak. Oyun sabit bir mikrofon kullanıyorsa listeden *CABLE Output*’u seç.</value></data>
+  <data name="TourGameManual" xml:space="preserve"><value>Oyun veya kayıt uygulamasında mikrofon olarak *CABLE Output*’u seç. Ses çıkışın kulaklığın veya hoparlörün olsun.</value></data>
+  <data name="TourGameMic" xml:space="preserve"><value>Oyundaki mikrofon</value></data>
+  <data name="TourHotkey" xml:space="preserve"><value>Oyundan çıkmadan gönder</value></data>
+  <data name="TourHotkeyActive" xml:space="preserve"><value>Kısayol iletim açıkken çalışır.</value></data>
+  <data name="TourHotkeyBody" xml:space="preserve"><value>Üç noktadan *Kısayol ata*’yı seç. Klibin adını ve sesini de burada düzenleyebilirsin. Tuşlara basıp kaydet. </value></data>
+  <data name="TourHotkeyDirect" xml:space="preserve"><value>Kilit açıkken kısayolla gönderebilirsin.</value></data>
+  <data name="TourImport" xml:space="preserve"><value>Seslerini ekle</value></data>
+  <data name="TourImportBody" xml:space="preserve"><value>*Ses ekle* ile birden fazla dosya seçebilir veya dosyalarını pencereye sürükleyebilirsin. Videolardan da ses alabilirsin.</value></data>
+  <data name="TourInstallBody" xml:space="preserve"><value>*VB-CABLE* görünmüyor. Kurulumdan sürücüyü ekle. Zaten kurduysan Windows’u yeniden başlat.</value></data>
+  <data name="TourInstallCable" xml:space="preserve"><value>Sanal kabloyu kur</value></data>
+  <data name="TourLibrary" xml:space="preserve"><value>Klibini bul</value></data>
+  <data name="TourLibraryBody" xml:space="preserve"><value>Bir satıra tıklayarak klibi seç. Yıldızla *Favoriler*’e ekle. Aramak için *Ctrl + F*’ye bas.</value></data>
+  <data name="TourLockBody" xml:space="preserve"><value>*Klipleri kilitle* gönderimi durdurur. Konuşmanı susturmak için oyunun veya mikrofonun kendi düğmesini kullan.</value></data>
+  <data name="TourMixAuto" xml:space="preserve"><value>*İletimi aç* ile konuşman ve kliplerin sanal kabloya gider. *İletimi kapat* ile Windows önceki mikrofonuna döner.</value></data>
+  <data name="TourMixFirst" xml:space="preserve"><value>İlk tıklamada aygıtlarını seç. *İletimi aç* sesini ve kliplerini iletir. Aynı düğmeyle iletimi kapatabilirsin.</value></data>
+  <data name="TourMixManual" xml:space="preserve"><value>*İletimi aç* ile sesin ve kliplerin sanal kabloya gider. İkisini de durdurmak için *İletimi kapat*’ı seç.</value></data>
+  <data name="TourMixTitle" xml:space="preserve"><value>İletimi aç ve kapat</value></data>
+  <data name="TourMute" xml:space="preserve"><value>Mikrofonu kontrol et</value></data>
+  <data name="TourMuteAuto" xml:space="preserve"><value>Bu düğme yalnızca MaysaPad’deki konuşmanı susturur. İletimi kapatırsan oyun tekrar kendi mikrofonunu duyabilir.</value></data>
+  <data name="TourMuteManual" xml:space="preserve"><value>Bu düğmeyle mikrofonunu susturup açabilirsin. Mikrofonun sessizdeyken de klip gönderebilirsin.</value></data>
+  <data name="TourNoCable" xml:space="preserve"><value>Dişli simgesinden *Ayarlar*’ı aç. Kendi mikrofonunu ve kulaklığını seç. Sanal çıkış için *VB-CABLE* gerekiyor.</value></data>
+  <data name="TourOtherInput" xml:space="preserve"><value>kullandığın kablonun *Input* ucuna ayarla.</value></data>
+  <data name="TourOtherOutput" xml:space="preserve"><value>Oyunda veya kayıt uygulamasında mikrofon olarak aynı kablonun *Output* ucunu seç. Çıkış aygıtın kulaklığın olsun.</value></data>
+  <data name="TourPickDevices" xml:space="preserve"><value>Ses aygıtlarını seç</value></data>
+  <data name="TourPickMic" xml:space="preserve"><value>Mikrofonunu seç</value></data>
+  <data name="TourPreferenceFailed" xml:space="preserve"><value>Tur tercihi kaydedilemedi. Bir sonraki açılışta tur yeniden görünebilir.</value></data>
+  <data name="TourPreview" xml:space="preserve"><value>Önce sen dinle</value></data>
+  <data name="TourPreviewBody" xml:space="preserve"><value>*Dinle* ile baştan, dalgaya tıklayarak istediğin yerden dinle. Sadece sen duyarsın. Sağdaki sürgü klibin sesini ayarlar.</value></data>
+  <data name="TourQuit" xml:space="preserve"><value>Uygulamayı kapat</value></data>
+  <data name="TourQuitBody" xml:space="preserve"><value>Tepsiye küçültme kapalı. *×* ile uygulamadan çıkabilirsin. Bu tercihi *Ayarlar*’daki Kısayollar ve davranış bölümünden değiştir.</value></data>
+  <data name="TourSaveInput" xml:space="preserve"><value>*CABLE Input* yapıp kaydet.</value></data>
+  <data name="TourScanning" xml:space="preserve"><value>Windows aygıtlarını kontrol ediyoruz. Ses girişini ve sanal kabloyu burada görebilirsin.</value></data>
+  <data name="TourSend" xml:space="preserve"><value>Klibini gönder</value></data>
+  <data name="TourSendBody" xml:space="preserve"><value>İletim açıkken *Gönder*’e bas. Klip baştan çalar ve konuşmana eklenir. *Kare düğme* yalnızca klibi durdurur.</value></data>
+  <data name="TourSendDirect" xml:space="preserve"><value>*Gönder*, klibi açık ve uyumlu mikrofon akışlarına ekler. Kare düğme sadece klibi durdurur.</value></data>
+  <data name="TourTray" xml:space="preserve"><value>MaysaPad’i arka plana al</value></data>
+  <data name="TourTrayBody" xml:space="preserve"><value>*×* pencereyi sistem tepsisine küçültür. Çıkmak için MaysaPad simgesine sağ tıklayıp *Tamamen çık*’ı seç.</value></data>
+  <data name="TourWelcome" xml:space="preserve"><value>MaysaPad’e hoş geldin</value></data>
+  <data name="TourWelcomeBody" xml:space="preserve"><value>İlk klibini eklemeyi ve oyun içinde göndermeyi öğren. Tur sırasında ses çalmaz, ayarların değişmez.</value></data>
+  <data name="TourWhichMic" xml:space="preserve"><value>Oyunda hangi mikrofon?</value></data>
+  <data name="TrayClipsOnly" xml:space="preserve"><value>MaysaPad · Yalnızca klipler</value></data>
+  <data name="TrayDirect" xml:space="preserve"><value>MaysaPad · Doğrudan mikrofon</value></data>
+  <data name="TrayDirectMissing" xml:space="preserve"><value>MaysaPad · Mikrofon bağlantısı yok</value></data>
+  <data name="TrayExitHint" xml:space="preserve"><value> Tam çıkış için simgeye sağ tıkla.</value></data>
+  <data name="TrayLocked" xml:space="preserve"><value>MaysaPad · Klipler kilitli</value></data>
+  <data name="TrayVoice" xml:space="preserve"><value>MaysaPad · Mikrofon açık</value></data>
+  <data name="TurkishName" xml:space="preserve"><value>Türkçe</value></data>
+  <data name="Undo" xml:space="preserve"><value>Geri al</value></data>
+  <data name="UnknownDecodedFormat" xml:space="preserve"><value>Dönüştürülen sesin biçimi tanınamadı.</value></data>
+  <data name="Unlock" xml:space="preserve"><value>Kilidi aç</value></data>
+  <data name="UnlockToSend" xml:space="preserve"><value>Göndermek için önce klip kilidini aç.</value></data>
+  <data name="Unmute" xml:space="preserve"><value>Mikrofonu aç</value></data>
+  <data name="Unsigned16BE" xml:space="preserve"><value>16 bit PCM, işaretsiz (BE)</value></data>
+  <data name="Unsigned16LE" xml:space="preserve"><value>16 bit PCM, işaretsiz (LE)</value></data>
+  <data name="Unsigned24BE" xml:space="preserve"><value>24 bit PCM, işaretsiz (BE)</value></data>
+  <data name="Unsigned24LE" xml:space="preserve"><value>24 bit PCM, işaretsiz (LE)</value></data>
+  <data name="Unsigned32BE" xml:space="preserve"><value>32 bit PCM, işaretsiz (BE)</value></data>
+  <data name="Unsigned32LE" xml:space="preserve"><value>32 bit PCM, işaretsiz (LE)</value></data>
+  <data name="Unsigned8" xml:space="preserve"><value>8 bit PCM, işaretsiz</value></data>
+  <data name="UseModifiers" xml:space="preserve"><value>Bir işlev tuşu seç veya tuşa Ctrl, Alt ya da Shift ile birlikte bas.</value></data>
+  <data name="UseMonoStereo" xml:space="preserve"><value>Mono veya stereo bir ses seç.</value></data>
+  <data name="VideoFilter" xml:space="preserve"><value>|Video dosyaları|</value></data>
+  <data name="VirtualOut" xml:space="preserve"><value>Sanal çıkış</value></data>
+  <data name="Volume" xml:space="preserve"><value>Klip düzeyi</value></data>
+  <data name="VolumeDown" xml:space="preserve"><value>Ses −</value></data>
+  <data name="VolumeMute" xml:space="preserve"><value>Sessiz</value></data>
+  <data name="VolumeUp" xml:space="preserve"><value>Ses +</value></data>
+  <data name="WavePreview" xml:space="preserve"><value>Dalgadan dinle</value></data>
+  <data name="WavePreviewHelp" xml:space="preserve"><value>Ok tuşlarıyla konum seç. Boşlukla yalnızca kulaklıkta dinle.</value></data>
+  <data name="WindowsOnCable" xml:space="preserve"><value>Windows artık sanal kabloya ses gönderiyor. Diğer uygulamaların sesini paylaşmamak için kulaklığını varsayılan çıkış yap.</value></data>
+  <data name="WindowsSound" xml:space="preserve"><value>Windows ses ayarları</value></data>
+</root>

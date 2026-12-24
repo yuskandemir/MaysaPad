@@ -1,0 +1,16 @@
+* text=auto eol=lf
+*.ps1 text eol=lf
+*.psm1 text eol=lf
+*.iss text eol=lf
+*.cs text eol=lf
+*.xaml text eol=lf
+*.resx text eol=lf
+# Retain the original byte layout of third-party notices and WDK inputs.
+*.txt -text whitespace=cr-at-eol
+licenses/*.txt -text whitespace=cr-at-eol,-blank-at-eof
+*.inf -text whitespace=cr-at-eol
+*.png binary
+*.ico binary
+*.flac binary
+*.mp4 binary
+*.gif binary

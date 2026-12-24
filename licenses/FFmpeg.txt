@@ -1,0 +1,28 @@
+FFmpeg n8.1.4-43-gfc652537fd-20261223 • Windows x64
+Copyright (c) 2000-2026 the FFmpeg developers
+
+MaysaPad includes the unmodified FFmpeg command-line program in a compressed
+resource. On first use it is extracted into the user's local application data.
+MaysaPad launches it as a separate process to decode a local audio stream.
+No FFmpeg library is linked into the MaysaPad application.
+
+This FFmpeg build is provided by FFmpeg-Builds (win64 LGPL) under the GNU
+Lesser General Public License, version 3 or later, without any warranty.
+The accompanying files FFmpeg-LGPL-3.0.txt and FFmpeg-GPL-3.0.txt contain the
+license texts. FFmpeg-Build.txt records the binary's actual configuration.
+
+Project                  https://ffmpeg.org/
+Source for this revision https://github.com/FFmpeg/FFmpeg/tree/fc652537fd46691a7f29c9dcd2de4aaca45cec6f
+Source archive           https://github.com/FFmpeg/FFmpeg/archive/fc652537fd46691a7f29c9dcd2de4aaca45cec6f.tar.gz
+Builds and recipes       https://github.com/FFmpeg-Builds/FFmpeg-Builds
+Build recipe snapshot   https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/ffcad35d070bd4931eca7d11357d5bf17a106f5a
+Windows packages         https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases
+Windows archive          https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-12-23-12-40/ffmpeg-n8.1.4-43-gfc652537fd-win64-lgpl-8.1.zip
+ZIP SHA-256              9669430b586a37f44e5f112645f287a01ce668e64b8c20daeb0b64fcbcad1bcb
+ffmpeg.exe SHA-256       83198913f5044a395d981170ab47fe3300357be0fa7595a7be22cbc276f6c174
+
+The companion MaysaPad-1.0.0-ffmpeg.zip contains the identical ffmpeg.exe,
+FFmpeg source snapshot, build scripts, configuration and license texts.
+The upstream build scripts identify third-party libraries and their sources.
+MaysaPad makes no changes to FFmpeg.
+

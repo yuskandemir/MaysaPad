@@ -1,0 +1,64 @@
+; MaysaPad - isolated Windows 11 audio component.
+[Version]
+Signature = "$WINDOWS NT$"
+Class = AudioProcessingObject
+ClassGuid = {5989fce8-9cd0-467d-8a6a-5419e31529d4}
+Provider = %Vendor%
+DriverVer = 12/23/2026,0.5.0.0
+CatalogFile = MaysaPadApo.cat
+PnpLockdown = 1
+
+[Manufacturer]
+%Vendor% = Models,NTamd64.10.0...26100
+
+[Models.NTamd64.10.0...26100]
+%Name% = MicApo,SWC\VEN_MAYS&CID_MAYSAPADMIC
+
+[MicApo.NT]
+CopyFiles = MicFiles
+AddReg = MicClass,MicRegistration
+
+[MicApo.NT.Services]
+AddService = ,0x00000002
+
+[DestinationDirs]
+MicFiles = 13
+
+[MicFiles]
+MaysaPadApo.dll
+
+[SourceDisksNames]
+1 = %Name%
+
+[SourceDisksFiles]
+MaysaPadApo.dll = 1
+
+[MicClass]
+HKR,Classes\CLSID\%MicClsid%,,,%Name%
+HKR,Classes\CLSID\%MicClsid%\InProcServer32,,0x00020000,%13%\MaysaPadApo.dll
+HKR,Classes\CLSID\%MicClsid%\InProcServer32,ThreadingModel,,"Both"
+
+[MicRegistration]
+HKR,AudioEngine\AudioProcessingObjects\%MicClsid%,FriendlyName,,%Name%
+HKR,AudioEngine\AudioProcessingObjects\%MicClsid%,Copyright,,%Vendor%
+HKR,AudioEngine\AudioProcessingObjects\%MicClsid%,MajorVersion,0x00010001,1
+HKR,AudioEngine\AudioProcessingObjects\%MicClsid%,MinorVersion,0x00010001,0
+HKR,AudioEngine\AudioProcessingObjects\%MicClsid%,Flags,0x00010001,0xF
+HKR,AudioEngine\AudioProcessingObjects\%MicClsid%,MinInputConnections,0x00010001,1
+HKR,AudioEngine\AudioProcessingObjects\%MicClsid%,MaxInputConnections,0x00010001,1
+HKR,AudioEngine\AudioProcessingObjects\%MicClsid%,MinOutputConnections,0x00010001,1
+HKR,AudioEngine\AudioProcessingObjects\%MicClsid%,MaxOutputConnections,0x00010001,1
+HKR,AudioEngine\AudioProcessingObjects\%MicClsid%,MaxInstances,0x00010001,0xFFFFFFFF
+HKR,AudioEngine\AudioProcessingObjects\%MicClsid%,NumAPOInterfaces,0x00010001,1
+HKR,AudioEngine\AudioProcessingObjects\%MicClsid%,APOInterface0,,"{FD7F2B29-24D0-4B5C-B177-592C39F9CA10}"
+
+[SignatureAttributes]
+MaysaPadApo.dll = SignatureAttributes.PETrust
+
+[SignatureAttributes.PETrust]
+PETrust = true
+
+[Strings]
+Vendor = "MaysaPad"
+Name = "MaysaPad Microphone"
+MicClsid = "{673266D4-15B4-4172-9EF8-0571C19B26AF}"

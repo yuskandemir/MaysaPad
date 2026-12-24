@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="ActiveSessionChanged" xml:space="preserve"><value>The active session changed.</value></data>
+  <data name="Add" xml:space="preserve"><value>Add</value></data>
+  <data name="AddClips" xml:space="preserve"><value>Add clips</value></data>
+  <data name="AddFavorite" xml:space="preserve"><value>Add to favorites</value></data>
+  <data name="AddFileFailed" xml:space="preserve"><value>Couldn’t add “{0}”. {1}</value></data>
+  <data name="AllFilesFilter" xml:space="preserve"><value>|All files|*.*</value></data>
+  <data name="AnyKey" xml:space="preserve"><value>Any key</value></data>
+  <data name="AssignHotkey" xml:space="preserve"><value>Assign hotkey</value></data>
+  <data name="Audio" xml:space="preserve"><value>Audio</value></data>
+  <data name="AudioDeviceLost" xml:space="preserve"><value>An audio device disconnected. Mixing stopped. Select your devices again.</value></data>
+  <data name="AudioFilter" xml:space="preserve"><value>|Audio files|</value></data>
+  <data name="AudioIncomplete" xml:space="preserve"><value>Audio data is incomplete.</value></data>
+  <data name="AudioSettings" xml:space="preserve"><value>Audio settings</value></data>
+  <data name="AudioTooLong" xml:space="preserve"><value>This audio is too long.</value></data>
+  <data name="AudioVideoFilter" xml:space="preserve"><value>Audio and video files|</value></data>
+  <data name="AutoSwitch" xml:space="preserve"><value>Switch audio devices automatically</value></data>
+  <data name="AutoSwitchDetails" xml:space="preserve"><value>When mixing starts, Windows switches to VB-CABLE. When you stop, your previous microphone is restored.</value></data>
+  <data name="AvoidDesktopAudio" xml:space="preserve"><value>Set both Windows playback and communications outputs to your headphones so others won’t hear your desktop.</value></data>
+  <data name="Back" xml:space="preserve"><value>Back</value></data>
+  <data name="BlockedKey" xml:space="preserve"><value> is unavailable. Choose another hotkey.</value></data>
+  <data name="CableInstallHint" xml:space="preserve"><value>VB-CABLE is missing. Restart Windows if you just installed it.</value></data>
+  <data name="CableMissing" xml:space="preserve"><value>VB-CABLE not found</value></data>
+  <data name="CableSetup" xml:space="preserve"><value>Set up VB-CABLE</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="CancelAdding" xml:space="preserve"><value>Cancel import</value></data>
+  <data name="CancelAddingMany" xml:space="preserve"><value>Cancel import ({0} / {1})</value></data>
+  <data name="CancelAndClose" xml:space="preserve"><value>Cancel restart and close</value></data>
+  <data name="CancelImport" xml:space="preserve"><value>Cancel</value></data>
+  <data name="CancelMix" xml:space="preserve"><value>Cancel starting the mix</value></data>
+  <data name="CancelRestart" xml:space="preserve"><value>Cancel restart</value></data>
+  <data name="CancelRestartHelp" xml:space="preserve"><value>Press any key to cancel the restart.</value></data>
+  <data name="Channels" xml:space="preserve"><value>Channels</value></data>
+  <data name="CheckAudioFormat" xml:space="preserve"><value>Check the audio format.</value></data>
+  <data name="CheckExtension" xml:space="preserve"><value>Check whether the microphone extension supports this device</value></data>
+  <data name="CheckFileAccess" xml:space="preserve"><value>Check the file and your write permissions.</value></data>
+  <data name="CheckNoDevices" xml:space="preserve"><value>This check leaves audio devices closed.</value></data>
+  <data name="ChooseCableEnds" xml:space="preserve"><value>CABLE Input here, CABLE Output in your game or recorder.</value></data>
+  <data name="ChooseConnectedCable" xml:space="preserve"><value>Select a connected virtual output or refresh the list.</value></data>
+  <data name="ChooseFiles" xml:space="preserve"><value>Choose files</value></data>
+  <data name="ChooseFilesInFolder" xml:space="preserve"><value>Select the audio files inside the folder.</value></data>
+  <data name="ChooseMicSettings" xml:space="preserve"><value>Choose a microphone in Settings.</value></data>
+  <data name="ChooseOtherOutput" xml:space="preserve"><value>Select the same cable’s Output in your game or recorder.</value></data>
+  <data name="ClearHotkey" xml:space="preserve"><value>Clear hotkey</value></data>
+  <data name="ClearSearch" xml:space="preserve"><value>Clear search</value></data>
+  <data name="ClearSend" xml:space="preserve"><value>Clear send hotkey</value></data>
+  <data name="ClearStop" xml:space="preserve"><value>Clear stop hotkey</value></data>
+  <data name="ClipAdded" xml:space="preserve"><value>Clip added.</value></data>
+  <data name="ClipAlreadyInLibrary" xml:space="preserve"><value>This clip is already in your library.</value></data>
+  <data name="ClipLevel" xml:space="preserve"><value>Clip volume</value></data>
+  <data name="ClipMenu" xml:space="preserve"><value>Clip menu</value></data>
+  <data name="ClipName" xml:space="preserve"><value>Clip name</value></data>
+  <data name="ClipTooLong" xml:space="preserve"><value>Choose a clip that’s five minutes or shorter.</value></data>
+  <data name="ClipboardUnavailable" xml:space="preserve"><value>The clipboard is unavailable right now.</value></data>
+  <data name="Clips" xml:space="preserve"><value>Clips</value></data>
+  <data name="ClipsAdded" xml:space="preserve"><value>Added {0} clips.</value></data>
+  <data name="Close" xml:space="preserve"><value>Close</value></data>
+  <data name="CloseKey" xml:space="preserve"><value>Close (Esc)</value></data>
+  <data name="CloseOlderVersion" xml:space="preserve"><value>A previous version of MaysaPad is still running. Right-click its tray icon, select “Quit MaysaPad” and try again.</value></data>
+  <data name="Copy" xml:space="preserve"><value>Copy</value></data>
+  <data name="Countdown" xml:space="preserve"><value>Countdown</value></data>
+  <data name="Cut" xml:space="preserve"><value>Cut</value></data>
+  <data name="DecodeFailed" xml:space="preserve"><value>Couldn’t read the audio. The file may be damaged, protected or in an unsupported format.</value></data>
+  <data name="DecoderMissing" xml:space="preserve"><value>The audio decoder is missing from the application package.</value></data>
+  <data name="DecoderRunFailed" xml:space="preserve"><value>Couldn’t run the audio decoder. Check app permissions.</value></data>
+  <data name="DecoderStartFailed" xml:space="preserve"><value>Couldn’t start the audio decoder.</value></data>
+  <data name="DecoderTimeout" xml:space="preserve"><value>Decoding took too long.</value></data>
+  <data name="DecoderVerificationFailed" xml:space="preserve"><value>Couldn’t verify the audio decoder.</value></data>
+  <data name="DesktopAudioRisk" xml:space="preserve"><value>Others may hear your desktop. Set both Windows outputs to your headphones.</value></data>
+  <data name="DeviceReadFailed" xml:space="preserve"><value>Can’t read audio devices. Check Windows sound settings and refresh.</value></data>
+  <data name="DeviceUnplugged" xml:space="preserve"><value>A selected device disconnected. Mixing stopped.</value></data>
+  <data name="Devices" xml:space="preserve"><value>Audio devices</value></data>
+  <data name="DirectMic" xml:space="preserve"><value>Direct microphone</value></data>
+  <data name="DirectNotReady" xml:space="preserve"><value>Direct mode isn’t ready. Check your microphone in Settings.</value></data>
+  <data name="DirectStreamLost" xml:space="preserve"><value>The microphone stream closed. Sending stopped.</value></data>
+  <data name="Disconnected" xml:space="preserve"><value>Selected device is disconnected</value></data>
+  <data name="DropFiles" xml:space="preserve"><value>Drop files here</value></data>
+  <data name="DropHere" xml:space="preserve"><value>Drag audio files here</value></data>
+  <data name="DuplicateKey" xml:space="preserve"><value> is already assigned.</value></data>
+  <data name="Duplicates" xml:space="preserve"><value>Skipped {0} duplicates.</value></data>
+  <data name="EditClip" xml:space="preserve"><value>Edit clip</value></data>
+  <data name="EmptyAudio" xml:space="preserve"><value>The audio is empty.</value></data>
+  <data name="EmptyFile" xml:space="preserve"><value>This file is empty.</value></data>
+  <data name="EnableSending" xml:space="preserve"><value>Enable clip sending</value></data>
+  <data name="Encoding" xml:space="preserve"><value>Encoding</value></data>
+  <data name="EnhancementsDisabled" xml:space="preserve"><value>Audio enhancements are off for this microphone.</value></data>
+  <data name="EnterName" xml:space="preserve"><value>Enter a clip name.</value></data>
+  <data name="EstimatedDuration" xml:space="preserve"><value>Estimated duration   </value></data>
+  <data name="ExtensionMissing" xml:space="preserve"><value>The MaysaPad extension isn’t installed on this microphone.</value></data>
+  <data name="FailedImports" xml:space="preserve"><value>Couldn’t add {0} files.</value></data>
+  <data name="Favorite" xml:space="preserve"><value>Favorite</value></data>
+  <data name="Favorites" xml:space="preserve"><value>Favorites</value></data>
+  <data name="FindingCable" xml:space="preserve"><value>Looking for virtual output…</value></data>
+  <data name="FindingMic" xml:space="preserve"><value>Looking for microphone…</value></data>
+  <data name="FindingPlayback" xml:space="preserve"><value>Looking for playback device…</value></data>
+  <data name="Finish" xml:space="preserve"><value>Finish</value></data>
+  <data name="Float32BE" xml:space="preserve"><value>32-bit float (BE)</value></data>
+  <data name="Float32LE" xml:space="preserve"><value>32-bit float (LE)</value></data>
+  <data name="Float64BE" xml:space="preserve"><value>64-bit float (BE)</value></data>
+  <data name="Float64LE" xml:space="preserve"><value>64-bit float (LE)</value></data>
+  <data name="FourChannels" xml:space="preserve"><value>4 channels</value></data>
+  <data name="Gain" xml:space="preserve"><value>Gain</value></data>
+  <data name="GameOrRecorder" xml:space="preserve"><value>Game or recorder</value></data>
+  <data name="GetStarted" xml:space="preserve"><value>Get started</value></data>
+  <data name="Headphones" xml:space="preserve"><value>Headphones or speakers</value></data>
+  <data name="HeadphonesLost" xml:space="preserve"><value>Headphones disconnected. Local playback stopped.</value></data>
+  <data name="Hotkey" xml:space="preserve"><value>Hotkey</value></data>
+  <data name="HotkeyExample" xml:space="preserve"><value>Try F5 or Ctrl + 1.</value></data>
+  <data name="HotkeysEnabled" xml:space="preserve"><value>Clip hotkeys enabled.</value></data>
+  <data name="HotkeysPaused" xml:space="preserve"><value>Clip hotkeys paused.</value></data>
+  <data name="HotkeysPausedReason" xml:space="preserve"><value>Clip hotkeys paused. </value></data>
+  <data name="ImportCanceled" xml:space="preserve"><value>Import canceled.</value></data>
+  <data name="InvalidClip" xml:space="preserve"><value>Invalid clip entry.</value></data>
+  <data name="InvalidHotkey" xml:space="preserve"><value>This key is unavailable. Choose a different hotkey.</value></data>
+  <data name="KeepGameDefault" xml:space="preserve"><value>Leave the game’s microphone on Default.</value></data>
+  <data name="KeepMixBody" xml:space="preserve"><value>If you keep mixing, your microphone and clips can still reach other apps while the window is hidden.</value></data>
+  <data name="KeepMixTitle" xml:space="preserve"><value>Keep mixing in the tray?</value></data>
+  <data name="KeepRunning" xml:space="preserve"><value>Keep running</value></data>
+  <data name="KeyUnavailable" xml:space="preserve"><value>
+Hotkey unavailable.</value></data>
+  <data name="Language" xml:space="preserve"><value>Language</value></data>
+  <data name="LanguageHelp" xml:space="preserve"><value>Display language</value></data>
+  <data name="LargeFile" xml:space="preserve"><value>This file exceeds the 128 MB limit.</value></data>
+  <data name="LeftArrow" xml:space="preserve"><value>Left arrow</value></data>
+  <data name="Level" xml:space="preserve"><value>Volume</value></data>
+  <data name="LevelUp" xml:space="preserve"><value>Level up</value></data>
+  <data name="LocalPlayback" xml:space="preserve"><value>Playback device</value></data>
+  <data name="LockClips" xml:space="preserve"><value>Lock clips</value></data>
+  <data name="LockKeyHint" xml:space="preserve"><value>{0} locks clips. Your microphone stays on.</value></data>
+  <data name="LockNotSaved" xml:space="preserve"><value>The lock setting only applies to this session.</value></data>
+  <data name="ManualRouteRequired" xml:space="preserve"><value>Couldn’t switch the Windows microphone. Choose the cable’s Output in your game or recorder.</value></data>
+  <data name="Maximize" xml:space="preserve"><value>Maximize or restore</value></data>
+  <data name="MenuFavorite" xml:space="preserve"><value>Add to favorites</value></data>
+  <data name="Meters" xml:space="preserve"><value>Microphone and virtual output levels</value></data>
+  <data name="MicCheckFailed" xml:space="preserve"><value>Couldn’t verify the microphone connection.</value></data>
+  <data name="MicLevel" xml:space="preserve"><value>Microphone level</value></data>
+  <data name="MicMeter" xml:space="preserve"><value>MIC</value></data>
+  <data name="MicMissing" xml:space="preserve"><value>No microphone found</value></data>
+  <data name="MicMuted" xml:space="preserve"><value>The microphone is muted.</value></data>
+  <data name="MicPermissions" xml:space="preserve"><value>Microphone permissions</value></data>
+  <data name="MicRemoved" xml:space="preserve"><value>The microphone disconnected.</value></data>
+  <data name="MicUnplugged" xml:space="preserve"><value>The microphone disconnected. Sending stopped.</value></data>
+  <data name="Microphone" xml:space="preserve"><value>Microphone</value></data>
+  <data name="Minimize" xml:space="preserve"><value>Minimize</value></data>
+  <data name="MinimizeToTray" xml:space="preserve"><value>Minimize to tray on close</value></data>
+  <data name="MismatchedAudioSize" xml:space="preserve"><value>The size of this file doesn’t match the selected format.</value></data>
+  <data name="MixMeter" xml:space="preserve"><value>MIX</value></data>
+  <data name="Monitor" xml:space="preserve"><value>Let me hear clips I send</value></data>
+  <data name="Mute" xml:space="preserve"><value>Mute microphone</value></data>
+  <data name="Muted" xml:space="preserve"><value>Muted</value></data>
+  <data name="Next" xml:space="preserve"><value>Next</value></data>
+  <data name="NextTrack" xml:space="preserve"><value>Next</value></data>
+  <data name="NoAudioTrack" xml:space="preserve"><value>This file has no audio track.</value></data>
+  <data name="NoClipMatch" xml:space="preserve"><value>No matching clips</value></data>
+  <data name="NoDirectStream" xml:space="preserve"><value>No microphone stream found. Select the same microphone in your game.</value></data>
+  <data name="NoFavoriteMatch" xml:space="preserve"><value>No matching favorites</value></data>
+  <data name="NoFavorites" xml:space="preserve"><value>Your favorites will appear here</value></data>
+  <data name="NoFolders" xml:space="preserve"><value>Choose files inside the folder</value></data>
+  <data name="NoMuteOnLock" xml:space="preserve"><value>Locking clips leaves your microphone on.</value></data>
+  <data name="NoReadableAudio" xml:space="preserve"><value>No readable audio was found in this file.</value></data>
+  <data name="Notification" xml:space="preserve"><value>Notification</value></data>
+  <data name="OpenAudioFailed" xml:space="preserve"><value>Couldn’t open this clip. Check the file and add it again.</value></data>
+  <data name="OpenLinkFailed" xml:space="preserve"><value>Couldn’t open the link. </value></data>
+  <data name="OutputChanged" xml:space="preserve"><value>The Windows output device changed.</value></data>
+  <data name="Paste" xml:space="preserve"><value>Paste</value></data>
+  <data name="PauseHotkeys" xml:space="preserve"><value>Pause clip hotkeys</value></data>
+  <data name="PhysicalMic" xml:space="preserve"><value>Physical microphone</value></data>
+  <data name="PlayPause" xml:space="preserve"><value>Play / Pause</value></data>
+  <data name="Playback" xml:space="preserve"><value>Playback</value></data>
+  <data name="PlaybackMissing" xml:space="preserve"><value>No playback device found</value></data>
+  <data name="Preferences" xml:space="preserve"><value>Hotkeys and behavior</value></data>
+  <data name="PressKeys" xml:space="preserve"><value>Press keys…</value></data>
+  <data name="PressToCancel" xml:space="preserve"><value>Press any key to cancel.</value></data>
+  <data name="PreventCablePreview" xml:space="preserve"><value>Choose headphones or speakers for private previews.</value></data>
+  <data name="Preview" xml:space="preserve"><value>Preview</value></data>
+  <data name="PreviewClip" xml:space="preserve"><value>Preview clip</value></data>
+  <data name="PreviewOutputFailed" xml:space="preserve"><value>Couldn’t open the playback device. Check your audio settings.</value></data>
+  <data name="PreviewPrefix" xml:space="preserve"><value>Preview · </value></data>
+  <data name="Previewing" xml:space="preserve"><value>Previewing</value></data>
+  <data name="PreviousTrack" xml:space="preserve"><value>Previous</value></data>
+  <data name="QuitApp" xml:space="preserve"><value>Quit MaysaPad</value></data>
+  <data name="QuitMixAuto" xml:space="preserve"><value>Mixing will stop and MaysaPad will restore the previous microphone selection.</value></data>
+  <data name="QuitMixManual" xml:space="preserve"><value>Mixing will stop. Select your microphone again in your game or call to keep talking.</value></data>
+  <data name="QuitTitle" xml:space="preserve"><value>Quit MaysaPad?</value></data>
+  <data name="RawAudio" xml:space="preserve"><value>Raw audio format</value></data>
+  <data name="RawFilter" xml:space="preserve"><value>|Raw audio files|</value></data>
+  <data name="ReadFailed" xml:space="preserve"><value>Couldn’t read the audio.</value></data>
+  <data name="ReadFileFailed" xml:space="preserve"><value>Couldn’t read “{0}”.</value></data>
+  <data name="ReadingDevices" xml:space="preserve"><value>Checking Windows audio devices…</value></data>
+  <data name="RecheckMic" xml:space="preserve"><value>Check the selected microphone extension again</value></data>
+  <data name="ReconnectFailed" xml:space="preserve"><value> Couldn’t reconnect to the previous microphone.</value></data>
+  <data name="RefreshDevices" xml:space="preserve"><value>Refresh devices</value></data>
+  <data name="ReleaseToImport" xml:space="preserve"><value>Drop to add this clip</value></data>
+  <data name="ReleaseToImportMany" xml:space="preserve"><value>Drop to add {0} files</value></data>
+  <data name="Remove" xml:space="preserve"><value>Remove</value></data>
+  <data name="RemoveClipFailed" xml:space="preserve"><value>Couldn’t remove this clip.</value></data>
+  <data name="RemoveClipHint" xml:space="preserve"><value>Only the copy in MaysaPad will be deleted.</value></data>
+  <data name="RemoveClipTitle" xml:space="preserve"><value>Remove this clip?</value></data>
+  <data name="RemoveFavorite" xml:space="preserve"><value>Remove from favorites</value></data>
+  <data name="RemoveLockKey" xml:space="preserve"><value>Remove lock hotkey</value></data>
+  <data name="RemoveStopMixKey" xml:space="preserve"><value>Remove stop mixing hotkey</value></data>
+  <data name="ReservedHotkey" xml:space="preserve"><value>MaysaPad already uses this hotkey.</value></data>
+  <data name="ReservedKey" xml:space="preserve"><value> is used by MaysaPad. Choose another hotkey.</value></data>
+  <data name="RestartBody" xml:space="preserve"><value>VB-CABLE is installed. To restart later, cancel the countdown and save your work. Then restart Windows when you’re ready.</value></data>
+  <data name="RestartHeading" xml:space="preserve"><value>Windows will restart</value></data>
+  <data name="RestartRemaining" xml:space="preserve"><value>Time until restart</value></data>
+  <data name="RestartTitle" xml:space="preserve"><value>MaysaPad · Windows will restart</value></data>
+  <data name="RestoreFailed" xml:space="preserve"><value>Couldn’t restore your microphone. Select it in Windows sound settings.</value></data>
+  <data name="RestoreMicHint" xml:space="preserve"><value>
+Windows switches back to your previous microphone. Others may hear you.</value></data>
+  <data name="RestoreMissing" xml:space="preserve"><value>A previous device is unavailable. Check Windows sound settings.</value></data>
+  <data name="ResumeHotkeys" xml:space="preserve"><value>Resume clip hotkeys</value></data>
+  <data name="Retry" xml:space="preserve"><value>Retry</value></data>
+  <data name="RetryHotkeys" xml:space="preserve"><value>Retry clip hotkeys
+</value></data>
+  <data name="RightArrow" xml:space="preserve"><value>Right arrow, Enter</value></data>
+  <data name="RouteWarning" xml:space="preserve"><value>Choose a compatible microphone or VB-CABLE in Audio devices before saving.</value></data>
+  <data name="Routing" xml:space="preserve"><value>Audio routing</value></data>
+  <data name="RunningInTray" xml:space="preserve"><value>MaysaPad is in the system tray.</value></data>
+  <data name="SampleClip" xml:space="preserve"><value>Sample clip</value></data>
+  <data name="SampleRate" xml:space="preserve"><value>Sample rate</value></data>
+  <data name="Save" xml:space="preserve"><value>Save</value></data>
+  <data name="SaveClipFailed" xml:space="preserve"><value>Couldn’t save the clip.</value></data>
+  <data name="SaveFailed" xml:space="preserve"><value>Couldn’t save. Check disk space and file permissions.</value></data>
+  <data name="Search" xml:space="preserve"><value>Search clips</value></data>
+  <data name="Second" xml:space="preserve"><value>second</value></data>
+  <data name="Seconds" xml:space="preserve"><value>seconds</value></data>
+  <data name="SelectActiveOutput" xml:space="preserve"><value>Select connected headphones or speakers to preview clips.</value></data>
+  <data name="SelectAll" xml:space="preserve"><value>Select all</value></data>
+  <data name="SelectCableInput" xml:space="preserve"><value>Select CABLE Input as your virtual output.</value></data>
+  <data name="SelectConnectedMic" xml:space="preserve"><value>Choose a connected microphone or refresh devices.</value></data>
+  <data name="SelectMicInGame" xml:space="preserve"><value>Choose this microphone in your game or Sound Recorder.</value></data>
+  <data name="SelectPhysicalMic" xml:space="preserve"><value>Select a physical microphone.</value></data>
+  <data name="SelectRealOutput" xml:space="preserve"><value>Select headphones or speakers for playback.</value></data>
+  <data name="SelectSafePlayback" xml:space="preserve"><value>Set Windows output to headphones or speakers before sending.</value></data>
+  <data name="SelectedVolume" xml:space="preserve"><value>Selected clip volume</value></data>
+  <data name="Send" xml:space="preserve"><value>Send</value></data>
+  <data name="SendHotkey" xml:space="preserve"><value>Send hotkey</value></data>
+  <data name="SendPrefix" xml:space="preserve"><value>Send · </value></data>
+  <data name="SendToCable" xml:space="preserve"><value>Send your voice and clips through the virtual cable</value></data>
+  <data name="SendWithMic" xml:space="preserve"><value>Send the selected clip with your voice</value></data>
+  <data name="Sending" xml:space="preserve"><value>Sending</value></data>
+  <data name="SeparateStopLock" xml:space="preserve"><value>Choose different hotkeys for stopping and locking clips.</value></data>
+  <data name="SeparateStopMix" xml:space="preserve"><value>Choose different hotkeys for stopping clips and stopping the mix.</value></data>
+  <data name="SessionChanged" xml:space="preserve"><value>The Windows session changed. Sending stopped.</value></data>
+  <data name="SessionLocked" xml:space="preserve"><value>Unlock your session to send clips.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Settings</value></data>
+  <data name="SettingsSaveFailed" xml:space="preserve"><value>Couldn’t save settings.</value></data>
+  <data name="ShowAllClips" xml:space="preserve"><value>Show all clips</value></data>
+  <data name="ShowApp" xml:space="preserve"><value>Show MaysaPad</value></data>
+  <data name="Signed8" xml:space="preserve"><value>8-bit signed PCM</value></data>
+  <data name="SingleSkipped" xml:space="preserve"><value>Skipped one file.</value></data>
+  <data name="Skip" xml:space="preserve"><value>Skip</value></data>
+  <data name="SkipFolders" xml:space="preserve"><value>Folders will be skipped.</value></data>
+  <data name="SkipTour" xml:space="preserve"><value>Skip tour</value></data>
+  <data name="Skipped" xml:space="preserve"><value>Skipped {0} files.</value></data>
+  <data name="SleepStopped" xml:space="preserve"><value>Sending stopped when Windows went to sleep.</value></data>
+  <data name="SpaceKey" xml:space="preserve"><value>Space</value></data>
+  <data name="StartMix" xml:space="preserve"><value>Start mixing</value></data>
+  <data name="StartMixAutomatic" xml:space="preserve"><value>Start mixing and temporarily switch the Windows microphone to CABLE Output</value></data>
+  <data name="StartMixFailed" xml:space="preserve"><value>Couldn’t start mixing. Check your microphone permissions and audio devices.</value></data>
+  <data name="StartMixFirst" xml:space="preserve"><value>Start mixing first.</value></data>
+  <data name="StartMixManual" xml:space="preserve"><value>Send your voice and clips to the virtual cable</value></data>
+  <data name="StartMixToSend" xml:space="preserve"><value>Select “Start mixing” before sending a clip.</value></data>
+  <data name="StartTime" xml:space="preserve"><value>0:00.00</value></data>
+  <data name="StartTour" xml:space="preserve"><value>Start the tour</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>MaysaPad couldn’t start. </value></data>
+  <data name="StillSending" xml:space="preserve"><value>Mixing is still on.</value></data>
+  <data name="Stop" xml:space="preserve"><value>Stop</value></data>
+  <data name="StopAndMinimize" xml:space="preserve"><value>Stop and hide</value></data>
+  <data name="StopAndOpen" xml:space="preserve"><value>Stop and open</value></data>
+  <data name="StopBeforeSettings" xml:space="preserve"><value>Mixing will stop so you can change audio devices.</value></data>
+  <data name="StopClip" xml:space="preserve"><value>Stop clip</value></data>
+  <data name="StopClips" xml:space="preserve"><value>Stop all clips</value></data>
+  <data name="StopClipsHint" xml:space="preserve"><value>
+Stops clips. Your microphone stays on.</value></data>
+  <data name="StopListening" xml:space="preserve"><value>Stop preview</value></data>
+  <data name="StopMix" xml:space="preserve"><value>Stop mixing</value></data>
+  <data name="StopPreview" xml:space="preserve"><value>Stop preview</value></data>
+  <data name="ToggleMic" xml:space="preserve"><value>Mute or unmute microphone</value></data>
+  <data name="Tour" xml:space="preserve"><value>Quick tour</value></data>
+  <data name="TourAfterImport" xml:space="preserve"><value>Wait for the import to finish before starting the tour.</value></data>
+  <data name="TourAutoDevices" xml:space="preserve"><value>MaysaPad selects your microphone and headphones automatically. Open *Settings* to change them.</value></data>
+  <data name="TourBackground" xml:space="preserve"><value>Close to the system tray</value></data>
+  <data name="TourBackgroundBody" xml:space="preserve"><value>Choose *Keep running* to keep mixing with the window closed. To quit, right-click the tray icon and select *Quit MaysaPad*.</value></data>
+  <data name="TourCheckOutput" xml:space="preserve"><value>Check your virtual output</value></data>
+  <data name="TourChooseDevices" xml:space="preserve"><value>Open *Settings* from the gear icon. Choose your microphone and headphones. Set the virtual output to </value></data>
+  <data name="TourDevices" xml:space="preserve"><value>Your audio devices</value></data>
+  <data name="TourDirectBody" xml:space="preserve"><value>In direct mode, this button locks or unlocks clips. Sending requires a compatible microphone stream.</value></data>
+  <data name="TourDirectDevices" xml:space="preserve"><value>Select a compatible microphone and playback device in Settings. Use *VB-CABLE* if the extension is missing.</value></data>
+  <data name="TourDirectGame" xml:space="preserve"><value>Select the same physical microphone in your game. Direct mode works with compatible microphone streams.</value></data>
+  <data name="TourDirectTitle" xml:space="preserve"><value>Control your clips</value></data>
+  <data name="TourFixOutput" xml:space="preserve"><value>Fix the device warning and refresh the list. Choose *CABLE Input* here and *CABLE Output* in your game or recorder.</value></data>
+  <data name="TourGameAuto" xml:space="preserve"><value>Leave the game’s microphone on *Default*. If the game needs a specific device, select *CABLE Output*.</value></data>
+  <data name="TourGameManual" xml:space="preserve"><value>Select *CABLE Output* as the microphone in your game or recorder. Keep playback on headphones or speakers.</value></data>
+  <data name="TourGameMic" xml:space="preserve"><value>Your in-game microphone</value></data>
+  <data name="TourHotkey" xml:space="preserve"><value>Set a hotkey</value></data>
+  <data name="TourHotkeyActive" xml:space="preserve"><value>Hotkeys work while mixing.</value></data>
+  <data name="TourHotkeyBody" xml:space="preserve"><value>Open the three-dot menu and choose *Assign hotkey*. Press the keys you want, then click *Save*. </value></data>
+  <data name="TourHotkeyDirect" xml:space="preserve"><value>Hotkeys work when clips are unlocked.</value></data>
+  <data name="TourImport" xml:space="preserve"><value>Add your clips</value></data>
+  <data name="TourImportBody" xml:space="preserve"><value>Choose *Add clips* to select several files, or drag them into the window. You can also import audio from videos.</value></data>
+  <data name="TourInstallBody" xml:space="preserve"><value>*VB-CABLE* is missing. Run the installer to add the driver. If you just installed it, restart Windows.</value></data>
+  <data name="TourInstallCable" xml:space="preserve"><value>Install the virtual cable</value></data>
+  <data name="TourLibrary" xml:space="preserve"><value>Find a clip</value></data>
+  <data name="TourLibraryBody" xml:space="preserve"><value>Click a row to select it. Use the star to add it to *Favorites*. Press *Ctrl + F* to search.</value></data>
+  <data name="TourLockBody" xml:space="preserve"><value>*Lock clips* stops sending clips. Use your microphone or your game’s mute control to mute your voice.</value></data>
+  <data name="TourMixAuto" xml:space="preserve"><value>*Start mixing* sends your voice and clips through the virtual cable. *Stop mixing* restores your Windows microphone.</value></data>
+  <data name="TourMixFirst" xml:space="preserve"><value>Choose your devices the first time. *Start mixing* sends your voice and clips. Use the same button to stop.</value></data>
+  <data name="TourMixManual" xml:space="preserve"><value>*Start mixing* sends your voice and clips to the virtual cable. Choose *Stop mixing* to stop both.</value></data>
+  <data name="TourMixTitle" xml:space="preserve"><value>Start and stop mixing</value></data>
+  <data name="TourMute" xml:space="preserve"><value>Control your microphone</value></data>
+  <data name="TourMuteAuto" xml:space="preserve"><value>Mute your voice in the mix while clips keep playing. When you stop mixing, your game may hear your mic again.</value></data>
+  <data name="TourMuteManual" xml:space="preserve"><value>Use this button to mute and unmute the microphone. You can still send clips while muted.</value></data>
+  <data name="TourNoCable" xml:space="preserve"><value>Open *Settings* with the gear icon. Choose your microphone and headphones. The virtual output needs *VB-CABLE*.</value></data>
+  <data name="TourOtherInput" xml:space="preserve"><value>your cable’s *Input*.</value></data>
+  <data name="TourOtherOutput" xml:space="preserve"><value>Use the same cable’s *Output* as the microphone in your game or recorder. Keep playback on your headphones.</value></data>
+  <data name="TourPickDevices" xml:space="preserve"><value>Choose audio devices</value></data>
+  <data name="TourPickMic" xml:space="preserve"><value>Choose a microphone</value></data>
+  <data name="TourPreferenceFailed" xml:space="preserve"><value>Couldn’t save the tour preference. The tour may open again next time.</value></data>
+  <data name="TourPreview" xml:space="preserve"><value>Hear it first</value></data>
+  <data name="TourPreviewBody" xml:space="preserve"><value>Click *Preview* to listen privately, or click the waveform to start at a specific point. Adjust volume on the right.</value></data>
+  <data name="TourQuit" xml:space="preserve"><value>Quit the app</value></data>
+  <data name="TourQuitBody" xml:space="preserve"><value>Minimize to tray is off. Use *×* to quit. Change this in *Settings* under Hotkeys and behavior.</value></data>
+  <data name="TourSaveInput" xml:space="preserve"><value>*CABLE Input* and save.</value></data>
+  <data name="TourScanning" xml:space="preserve"><value>Checking Windows devices. Your microphone and virtual cable will appear here.</value></data>
+  <data name="TourSend" xml:space="preserve"><value>Send a clip</value></data>
+  <data name="TourSendBody" xml:space="preserve"><value>Click *Send* to play the clip alongside your voice. The *square button* stops the clip and keeps your mic on.</value></data>
+  <data name="TourSendDirect" xml:space="preserve"><value>*Send* mixes the clip into compatible open microphone streams. The square button stops only the clip.</value></data>
+  <data name="TourTray" xml:space="preserve"><value>Minimize to tray</value></data>
+  <data name="TourTrayBody" xml:space="preserve"><value>*×* minimizes MaysaPad to the system tray. To exit, right-click its tray icon and choose *Quit MaysaPad*.</value></data>
+  <data name="TourWelcome" xml:space="preserve"><value>Welcome to MaysaPad</value></data>
+  <data name="TourWelcomeBody" xml:space="preserve"><value>Learn how to play a clip while you talk. This silent tour leaves your settings unchanged.</value></data>
+  <data name="TourWhichMic" xml:space="preserve"><value>Choose your in-game mic</value></data>
+  <data name="TrayClipsOnly" xml:space="preserve"><value>MaysaPad · Clips only</value></data>
+  <data name="TrayDirect" xml:space="preserve"><value>MaysaPad · Direct microphone</value></data>
+  <data name="TrayDirectMissing" xml:space="preserve"><value>MaysaPad · Microphone disconnected</value></data>
+  <data name="TrayExitHint" xml:space="preserve"><value> Right-click the tray icon to quit.</value></data>
+  <data name="TrayLocked" xml:space="preserve"><value>MaysaPad · Clips locked</value></data>
+  <data name="TrayVoice" xml:space="preserve"><value>MaysaPad · Microphone on</value></data>
+  <data name="TurkishName" xml:space="preserve"><value>Turkish</value></data>
+  <data name="Undo" xml:space="preserve"><value>Undo</value></data>
+  <data name="UnknownDecodedFormat" xml:space="preserve"><value>Unknown decoded audio format.</value></data>
+  <data name="Unlock" xml:space="preserve"><value>Unlock</value></data>
+  <data name="UnlockToSend" xml:space="preserve"><value>Unlock clips before sending.</value></data>
+  <data name="Unmute" xml:space="preserve"><value>Unmute microphone</value></data>
+  <data name="Unsigned16BE" xml:space="preserve"><value>16-bit unsigned PCM (BE)</value></data>
+  <data name="Unsigned16LE" xml:space="preserve"><value>16-bit unsigned PCM (LE)</value></data>
+  <data name="Unsigned24BE" xml:space="preserve"><value>24-bit unsigned PCM (BE)</value></data>
+  <data name="Unsigned24LE" xml:space="preserve"><value>24-bit unsigned PCM (LE)</value></data>
+  <data name="Unsigned32BE" xml:space="preserve"><value>32-bit unsigned PCM (BE)</value></data>
+  <data name="Unsigned32LE" xml:space="preserve"><value>32-bit unsigned PCM (LE)</value></data>
+  <data name="Unsigned8" xml:space="preserve"><value>8-bit unsigned PCM</value></data>
+  <data name="UseModifiers" xml:space="preserve"><value>Choose a function key or hold Ctrl, Alt or Shift with a key.</value></data>
+  <data name="UseMonoStereo" xml:space="preserve"><value>Choose a mono or stereo clip.</value></data>
+  <data name="VideoFilter" xml:space="preserve"><value>|Video files|</value></data>
+  <data name="VirtualOut" xml:space="preserve"><value>Virtual output</value></data>
+  <data name="Volume" xml:space="preserve"><value>Clip volume</value></data>
+  <data name="VolumeDown" xml:space="preserve"><value>Vol −</value></data>
+  <data name="VolumeMute" xml:space="preserve"><value>Mute</value></data>
+  <data name="VolumeUp" xml:space="preserve"><value>Vol +</value></data>
+  <data name="WavePreview" xml:space="preserve"><value>Preview from waveform</value></data>
+  <data name="WavePreviewHelp" xml:space="preserve"><value>Use the arrow keys to seek. Press Space to preview privately.</value></data>
+  <data name="WindowsOnCable" xml:space="preserve"><value>Windows is playing audio through the virtual cable. Set your headphones as the default output to keep desktop audio private.</value></data>
+  <data name="WindowsSound" xml:space="preserve"><value>Windows sound settings</value></data>
+</root>

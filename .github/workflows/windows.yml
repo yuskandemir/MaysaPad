@@ -1,0 +1,46 @@
+name: Windows build and checks
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-2025
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: pwsh
+    env:
+      DOTNET_NOLOGO: '1'
+      DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+    steps:
+      - name: Check out sources
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install the pinned .NET SDK
+        uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          global-json-file: global.json
+      - name: Test audio, routing, both languages and WPF search
+        run: ./build.ps1 -Fetch -VerifyCI
+      - name: Build the installer and exercise the isolated setup
+        run: ./Build-Setup.ps1 -Fetch -SkipBuild -Verify
+      - name: Check the assembled package
+        run: |
+          $version = ([xml](Get-Content src/MaysaPad.csproj -Raw)).Project.PropertyGroup.Version
+          $setup = "dist/MaysaPad-Setup-$version-win-x64.exe"
+          $expected = (Get-Content -LiteralPath "$setup.sha256" -Raw).Split(' ')[0]
+          if ((Get-FileHash -LiteralPath $setup).Hash -ne $expected) { throw 'Setup digest mismatch' }
+          $qa = Get-Content .tooling/setup/results.json -Raw | ConvertFrom-Json
+          if (!$qa.TestBuild -or $qa.ActualRestart -or $qa.ActualDriverInstall -or $qa.WindowsAudioChanges) {
+            throw 'Unexpected installer test mode'
+          }
+          Write-Host "Verified $($qa.Scenarios.Count) isolated installer cases for $version."

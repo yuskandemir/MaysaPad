@@ -1,0 +1,436 @@
+<Window x:Class="MaysaPad.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:app="clr-namespace:MaysaPad"
+ Title="MaysaPad" Icon="Assets/MaysaPad.ico" Width="1020" Height="598" MinWidth="740" MinHeight="470"
+ Style="{StaticResource {x:Type Window}}" WindowStyle="None" WindowStartupLocation="CenterScreen"
+ PreviewKeyDown="OnKey" AllowDrop="True" PreviewDrop="DropFiles" PreviewDragOver="OverFiles" PreviewDragLeave="LeaveFiles"
+ TextOptions.TextFormattingMode="Display" SnapsToDevicePixels="True" Background="#232324">
+ <WindowChrome.WindowChrome><WindowChrome CaptionHeight="0" GlassFrameThickness="0" CornerRadius="0" ResizeBorderThickness="5"/></WindowChrome.WindowChrome>
+ <Window.Resources>
+  <Geometry x:Key="IClipLock">M5 10 H19 Q21 10 21 12 V20 Q21 22 19 22 H5 Q3 22 3 20 V12 Q3 10 5 10 M7 10 V7 A5 5 0 0 1 17 7 V10 M12 15 V17</Geometry>
+  <Geometry x:Key="IClipUnlock">M5 10 H19 Q21 10 21 12 V20 Q21 22 19 22 H5 Q3 22 3 20 V12 Q3 10 5 10 M7 10 V7 A5 5 0 0 1 17 7 M12 15 V17</Geometry>
+  <LinearGradientBrush x:Key="KeyFace" StartPoint="0,0" EndPoint="0,1">
+   <GradientStop Color="#414144" Offset="0"/><GradientStop Color="#353538" Offset="1"/>
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="KeyFaceAccent" StartPoint="0,0" EndPoint="0,1">
+   <GradientStop Color="#FF8046" Offset="0"/><GradientStop Color="#FF6528" Offset="1"/>
+  </LinearGradientBrush>
+  <FontFamily x:Key="Digits">Cascadia Mono, Consolas</FontFamily>
+  <Style x:Key="MachineKey" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+   <Setter Property="Padding" Value="18,0"/><Setter Property="Height" Value="41"/>
+   <Setter Property="FontSize" Value="14"/><Setter Property="BorderThickness" Value="0,1,0,0"/>
+   <Setter Property="BorderBrush" Value="#4EFFFFFF"/>
+   <Setter Property="Background" Value="{StaticResource KeyFace}"/>
+   <Setter Property="Template"><Setter.Value>
+    <ControlTemplate TargetType="Button">
+     <Grid>
+      <Border Margin="0,2,0,0" Background="#0E0E0F" CornerRadius="5"/>
+      <Grid x:Name="Key" Margin="0,0,0,2">
+       <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="0,1,0,0" CornerRadius="5"/>
+       <Border x:Name="Flare" Background="White" Opacity="0" CornerRadius="5"/>
+       <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" Margin="{TemplateBinding Padding}"/>
+
+      </Grid>
+     </Grid>
+     <ControlTemplate.Triggers>
+      <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Flare" Property="app:Hover.Amount" Value=".09"/></Trigger>
+      <Trigger Property="IsPressed" Value="True">
+       <Setter TargetName="Key" Property="RenderTransform"><Setter.Value><TranslateTransform Y="2"/></Setter.Value></Setter>
+       <Setter TargetName="Flare" Property="Background" Value="Black"/><Setter TargetName="Flare" Property="app:Hover.Amount" Value=".13"/>
+      </Trigger>
+      <Trigger Property="IsEnabled" Value="False"><Setter TargetName="Key" Property="Opacity" Value=".48"/></Trigger>
+     </ControlTemplate.Triggers>
+    </ControlTemplate>
+   </Setter.Value></Setter>
+  </Style>
+  <Style x:Key="Tab" TargetType="Button" BasedOn="{StaticResource GhostButton}">
+   <Setter Property="Padding" Value="6,6"/><Setter Property="Height" Value="36"/><Setter Property="FontSize" Value="15"/>
+  </Style>
+  <Style x:Key="MenuAction" TargetType="Button" BasedOn="{StaticResource GhostButton}">
+   <Setter Property="HorizontalContentAlignment" Value="Left"/><Setter Property="Height" Value="37"/>
+   <Setter Property="Foreground" Value="#EFEFEC"/><Setter Property="Padding" Value="11,0"/><Setter Property="FontWeight" Value="Normal"/>
+   <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
+   <Style.Triggers>
+    <Trigger Property="IsKeyboardFocused" Value="True"><Setter Property="Background" Value="#48484C"/></Trigger>
+   </Style.Triggers>
+  </Style>
+ </Window.Resources>
+ <Border Name="Frame" BorderBrush="#363637" BorderThickness="1">
+  <Grid ClipToBounds="True">
+  <Grid x:Name="Surface" Background="#232324" Focusable="True" KeyboardNavigation.IsTabStop="False" FocusVisualStyle="{x:Null}">
+  <Grid.RowDefinitions><RowDefinition Height="56"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+  <Border Background="Transparent" MouseLeftButtonDown="TitleDrag">
+   <DockPanel Margin="21,0,11,0" LastChildFill="False">
+    <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
+     <Image Source="Assets/Logo.png" Width="32" Height="32" RenderOptions.BitmapScalingMode="HighQuality"/>
+     <TextBlock Text="MaysaPad" VerticalAlignment="Center" FontWeight="SemiBold" FontSize="19" Margin="8,-2,0,0"/>
+    </StackPanel>
+    <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
+     <Button Click="MuteClick" Style="{StaticResource GhostButton}" AutomationProperties.Name="{DynamicResource Ui.ToggleMic}" ToolTip="{DynamicResource Ui.ToggleMic}" Name="Mute" Height="36" Padding="10,0,6,0"><StackPanel Orientation="Horizontal"><Path Style="{StaticResource Glyph}" Data="{StaticResource IMic}" Name="MicIcon"/><TextBlock Margin="8,0,0,0" Padding="0,0,4,0" VerticalAlignment="Center" Name="MicLabel"/></StackPanel></Button>
+     <Button Click="PowerClick" Style="{StaticResource GhostButton}" AutomationProperties.Name="{DynamicResource Ui.StartMix}" ToolTip="{DynamicResource Ui.StartMix}" Name="Power" Margin="6,0,10,0" Height="36" Padding="12,0,8,0"><StackPanel Orientation="Horizontal"><Path Style="{StaticResource Glyph}" Data="{StaticResource IPower}" Name="PowerIcon"/><TextBlock Margin="8,0,0,0" Padding="0,0,4,0" VerticalAlignment="Center" Name="PowerText"/></StackPanel></Button>
+     <Button Click="SettingsClick" Style="{StaticResource IconButton}" AutomationProperties.Name="{DynamicResource Ui.Settings}" ToolTip="{DynamicResource Ui.Settings}" Name="PrefsButton"><StackPanel Orientation="Horizontal"><Path Style="{StaticResource Glyph}" Data="{StaticResource ISettings}" Width="18" Height="18"/></StackPanel></Button>
+     <Border Width="1" Background="#464646" Margin="12,7"/>
+     <Button Click="MinClick" Style="{StaticResource IconButton}" ToolTip="{DynamicResource Ui.Minimize}" AutomationProperties.Name="{DynamicResource Ui.Minimize}"><Path Stroke="#CDCDCA" Data="M0 0 H12" StrokeThickness="1.2"/></Button>
+     <Button Click="MaxClick" Style="{StaticResource IconButton}" AutomationProperties.Name="{DynamicResource Ui.Maximize}" ToolTip="{DynamicResource Ui.Maximize}" ><StackPanel Orientation="Horizontal"><Path Style="{StaticResource Glyph}" Data="{StaticResource IMax}" Name="MaxIcon" Width="12" Height="12" StrokeThickness="1.25"/></StackPanel></Button>
+     <Button Name="WindowClose" Click="CloseClick" AutomationProperties.Name="{DynamicResource Ui.Close}" ToolTip="{DynamicResource Ui.Close}" >
+      <Button.Style><Style TargetType="Button" BasedOn="{StaticResource IconButton}">
+       <Style.Triggers><Trigger Property="IsMouseOver" Value="True">
+        <Setter Property="Background" Value="#BA2824"/><Setter Property="Foreground" Value="White"/>
+       </Trigger></Style.Triggers>
+      </Style></Button.Style><StackPanel Orientation="Horizontal"><Path Style="{StaticResource Glyph}" Data="{StaticResource IClose}" Width="13" Height="13" StrokeThickness="1.4"/></StackPanel></Button>
+    </StackPanel>
+   </DockPanel>
+  </Border>
+  <Grid Grid.Row="1" Name="Deck">
+   <Grid.RowDefinitions>
+    <RowDefinition Name="DisplayHeight" Height="188"/>
+    <RowDefinition Name="TransportHeight" Height="68"/>
+    <RowDefinition Height="58"/>
+    <RowDefinition Height="*"/>
+   </Grid.RowDefinitions>
+   <Border Name="Display" Margin="19,0" Background="#0D0D0E" CornerRadius="8" BorderBrush="#484847" BorderThickness="0,0,0,1" Padding="2">
+    <Border CornerRadius="7" Padding="18,10,18,9" Name="DisplayBody">
+     <Border.Background><LinearGradientBrush StartPoint="0,0" EndPoint="0,1"><GradientStop Offset="0" Color="#161718"/><GradientStop Offset="1" Color="#101112"/></LinearGradientBrush></Border.Background>
+     <Grid>
+      <Grid.RowDefinitions><RowDefinition Height="43"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+      <DockPanel VerticalAlignment="Center">
+       <StackPanel Orientation="Horizontal" DockPanel.Dock="Right" VerticalAlignment="Center" Margin="14,0,1,0">
+        <TextBlock Name="Clock" FontFamily="{StaticResource Digits}" Foreground="#F7F5EF" FontSize="26" Text="{DynamicResource Ui.StartTime}"/>
+        <TextBlock Name="LengthText" FontFamily="{StaticResource Digits}" Foreground="#A09F9B" FontSize="14" Margin="10,10,0,0"/>
+       </StackPanel>
+       <StackPanel DockPanel.Dock="Right" VerticalAlignment="Center" Margin="0,0,5,0" Orientation="Horizontal">
+        <Path x:Name="PlayingIcon" Data="{StaticResource IHeadphones}" Width="16" Height="16" Style="{StaticResource Glyph}" Stroke="#FF8C56"/>
+        <TextBlock Name="Playing" Margin="7,0,0,0" Foreground="#FF9965" FontSize="13" MaxWidth="190" TextTrimming="CharacterEllipsis"/>
+       </StackPanel>
+       <TextBlock x:Name="ClipTitle" FontWeight="SemiBold" FontSize="24" TextTrimming="CharacterEllipsis" VerticalAlignment="Center" Margin="1,0,8,2"/>
+      </DockPanel>
+      <Grid Grid.Row="1" Margin="0,6,0,0">
+       <app:WaveView x:Name="Scope" IsHitTestVisible="False"/>
+       <Canvas Name="AuditionArea" Background="Transparent" Cursor="Hand" ClipToBounds="True"
+               Focusable="True" FocusVisualStyle="{StaticResource FocusOutline}" IsEnabled="{Binding IsEnabled,ElementName=PreviewButton}"
+               AutomationProperties.Name="{DynamicResource Ui.WavePreview}" AutomationProperties.HelpText="{DynamicResource Ui.WavePreviewHelp}"
+               MouseMove="PointerProbe" MouseLeave="LeaveProbe" MouseLeftButtonDown="GrabProbe" MouseLeftButtonUp="ReleaseProbe"
+               GotKeyboardFocus="FocusProbe" LostKeyboardFocus="BlurProbe" PreviewKeyDown="KeyProbe">
+        <Canvas Name="ProbeOverlay" IsHitTestVisible="False" Visibility="Collapsed">
+         <Border Name="ProbeLine" Width="1" Background="#F0EFEC"/>
+         <Border Name="ProbeLabel" Canvas.Top="4" Background="#F7333336" BorderBrush="#606063" BorderThickness="1" Padding="8,4" CornerRadius="4">
+          <StackPanel Orientation="Horizontal">
+           <Path Style="{StaticResource Glyph}" Data="{StaticResource IHeadphones}" Width="13" Height="13" Stroke="#FF975F"/>
+           <TextBlock Name="ProbeTime" FontFamily="{StaticResource Digits}" FontSize="13" Foreground="#FAF8F5" Margin="7,0,0,0"/>
+          </StackPanel>
+         </Border>
+        </Canvas>
+       </Canvas>
+      </Grid>
+     </Grid>
+    </Border>
+   </Border>
+   <DockPanel x:Name="Transport" Grid.Row="1" Margin="19,0" LastChildFill="False">
+    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+     <Button Click="PreviewPicked" Style="{StaticResource MachineKey}" AutomationProperties.Name="{DynamicResource Ui.Preview}" ToolTip="{DynamicResource Ui.Preview}" x:Name="PreviewButton" Width="108"><StackPanel Orientation="Horizontal"><Path Style="{StaticResource Glyph}" Data="{StaticResource IHeadphones}" /><TextBlock Margin="8,0,0,0" VerticalAlignment="Center" Text="{DynamicResource Ui.Preview}"/></StackPanel></Button>
+     <Button Click="SendPicked" Style="{StaticResource MachineKey}" AutomationProperties.Name="{DynamicResource Ui.Send}" ToolTip="{DynamicResource Ui.Send}" x:Name="SendButton" Margin="9,0" Width="112"><StackPanel Orientation="Horizontal"><Path Style="{StaticResource Glyph}" Data="{StaticResource ISend}" Width="16" Height="16"/><TextBlock Margin="8,0,0,0" VerticalAlignment="Center" Text="{DynamicResource Ui.Send}"/></StackPanel></Button>
+     <Button Click="StopClick" Style="{StaticResource MachineKey}" AutomationProperties.Name="{DynamicResource Ui.Stop}" ToolTip="{DynamicResource Ui.Stop}" x:Name="StopButton" Width="44" Padding="0"><StackPanel Orientation="Horizontal"><Path Style="{StaticResource Glyph}" Data="{StaticResource IStop}" Fill="#ECEBE6" Stroke="#ECEBE6" Width="12" Height="12"/></StackPanel></Button>
+    </StackPanel>
+    <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
+     <Grid Name="Levels" Margin="0,0,24,0" Visibility="Collapsed" VerticalAlignment="Center" ToolTip="{DynamicResource Ui.Meters}">
+      <Grid.ColumnDefinitions><ColumnDefinition Width="31"/><ColumnDefinition Width="116"/></Grid.ColumnDefinitions>
+      <Grid.RowDefinitions><RowDefinition Height="17"/><RowDefinition Height="17"/></Grid.RowDefinitions>
+      <TextBlock Text="{DynamicResource Ui.MicMeter}" VerticalAlignment="Center" FontSize="11" FontFamily="{StaticResource Digits}" Foreground="#CBCAC7"/>
+      <app:SignalMeter x:Name="InputLevel" Grid.Column="1" Height="8" VerticalAlignment="Center"/>
+      <TextBlock Grid.Row="1" Text="{DynamicResource Ui.MixMeter}" VerticalAlignment="Center" FontSize="11" FontFamily="{StaticResource Digits}" Foreground="#CBCAC7"/>
+      <app:SignalMeter x:Name="OutputLevel" Grid.Row="1" Grid.Column="1" Height="8" VerticalAlignment="Center"/>
+     </Grid>
+     <Path Data="{StaticResource IVolume}" Opacity="{Binding Opacity,ElementName=GainValue}" Style="{StaticResource Glyph}" Stroke="#D9D9D4" Width="18" Height="18"/>
+     <Grid x:Name="GainPanel" Margin="10,0" Width="166" Height="36">
+      <Slider x:Name="Gain" Minimum="0" Maximum="1.5" SmallChange=".01" LargeChange=".1" ValueChanged="VolumeChanged" AutomationProperties.Name="{DynamicResource Ui.SelectedVolume}" ToolTip="{DynamicResource Ui.Volume}"/>
+      <app:GainScale VerticalAlignment="Bottom" Height="5" IsHitTestVisible="False" Opacity="{Binding Opacity,ElementName=GainValue}"/>
+     </Grid>
+     <TextBlock Name="GainValue" TextAlignment="Right" FontFamily="{StaticResource Digits}" Foreground="#E8E7E2" FontSize="14" VerticalAlignment="Center" Width="42"/>
+    </StackPanel>
+   </DockPanel>
+   <Border Grid.Row="2" Grid.RowSpan="2" Background="#1C1C1E" BorderThickness="0,1,0,0" BorderBrush="#38383A"/>
+   <Grid Grid.Row="2" Margin="16,0,19,0">
+    <StackPanel Name="TabGroup" Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Center">
+     <Button Name="AllClips" Content="{DynamicResource Ui.Clips}" Click="TabClick" Style="{StaticResource Tab}" Margin="0,0,13,0"/>
+     <Button Name="Favorites" Content="{DynamicResource Ui.Favorites}" Click="TabClick" Style="{StaticResource Tab}"/>
+    </StackPanel>
+    <Border Name="Indicator" Height="2" Width="41" Margin="0,0,0,4" VerticalAlignment="Bottom" HorizontalAlignment="Left" Background="#FF692E"/>
+    <StackPanel Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Right">
+     <Border x:Name="SearchBox" Width="222" Height="36" BorderThickness="1" CornerRadius="6"
+             PreviewMouseLeftButtonDown="FocusSearchFromSurface">
+      <Border.Style>
+       <Style TargetType="Border">
+        <Setter Property="Background" Value="{StaticResource Field}"/>
+        <Setter Property="BorderBrush" Value="#424244"/>
+        <Style.Triggers>
+         <Trigger Property="IsMouseOver" Value="True">
+          <Setter Property="BorderBrush" Value="#69696B"/>
+         </Trigger>
+         <Trigger Property="IsKeyboardFocusWithin" Value="True">
+          <Setter Property="BorderBrush" Value="#FF905D"/>
+          <Setter Property="Background" Value="#131314"/>
+         </Trigger>
+        </Style.Triggers>
+       </Style>
+      </Border.Style>
+      <Grid>
+       <Grid.ColumnDefinitions><ColumnDefinition Width="33"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+       <Path Data="{StaticResource ISearch}" Width="15" Height="15" HorizontalAlignment="Center" IsHitTestVisible="False">
+        <Path.Style>
+         <Style TargetType="Path" BasedOn="{StaticResource Glyph}">
+          <Setter Property="Stroke" Value="#ADADAF"/>
+          <Style.Triggers>
+           <DataTrigger Binding="{Binding IsKeyboardFocusWithin,ElementName=SearchBox}" Value="True">
+            <Setter Property="Stroke" Value="#FF905D"/>
+           </DataTrigger>
+          </Style.Triggers>
+         </Style>
+        </Path.Style>
+       </Path>
+       <TextBox x:Name="Search" ContextMenu="{StaticResource TextActions}" Grid.Column="1" AutomationProperties.Name="{DynamicResource Ui.Search}" AutomationProperties.AcceleratorKey="Ctrl+F"
+                TextChanged="FilterChanged" Padding="0" Margin="0,0,3,0" BorderThickness="0" Background="Transparent"
+                FontSize="14" MaxLength="256" AllowDrop="True" IsUndoEnabled="True" VerticalContentAlignment="Center"/>
+       <!-- TextBox's single-line editor has an internal 2 DIP leading edge. The prompt
+            and the editor share one column. Never crossfade the prompt with a live caret. -->
+       <TextBlock Grid.Column="1" x:Name="SearchHint" Text="{DynamicResource Ui.Search}" Margin="2,0,0,0" VerticalAlignment="Center"
+                  IsHitTestVisible="False" Foreground="#ADADAF" FontSize="14">
+        <TextBlock.Style><Style TargetType="TextBlock">
+         <Setter Property="Visibility" Value="Collapsed"/>
+         <Style.Triggers>
+          <MultiDataTrigger>
+           <MultiDataTrigger.Conditions>
+            <Condition Binding="{Binding Text,ElementName=Search}" Value=""/>
+            <Condition Binding="{Binding IsKeyboardFocusWithin,ElementName=SearchBox}" Value="False"/>
+            <Condition Binding="{Binding IsFocused,ElementName=Search}" Value="False"/>
+           </MultiDataTrigger.Conditions>
+           <Setter Property="Visibility" Value="Visible"/>
+          </MultiDataTrigger>
+         </Style.Triggers>
+        </Style></TextBlock.Style>
+       </TextBlock>
+       <TextBlock Text="Ctrl+F" Grid.Column="2" Visibility="{Binding Visibility,ElementName=SearchHint}"
+                  FontSize="12" Foreground="#96969A" VerticalAlignment="Center" Margin="0,0,11,0" IsHitTestVisible="False"/>
+       <Button x:Name="ClearQuery" Grid.Column="2" Click="ClearSearch" Focusable="False" Width="30" Height="30" Margin="0,0,2,0"
+               AutomationProperties.Name="{DynamicResource Ui.ClearSearch}" ToolTip="{DynamicResource Ui.ClearSearch}">
+        <Button.Style><Style TargetType="Button" BasedOn="{StaticResource IconButton}">
+         <Style.Triggers>
+          <DataTrigger Binding="{Binding Text,ElementName=Search}" Value=""><Setter Property="Visibility" Value="Collapsed"/></DataTrigger>
+         </Style.Triggers>
+        </Style></Button.Style>
+        <Path Style="{StaticResource Glyph}" Data="{StaticResource IClose}" Width="11" Height="11"/>
+       </Button>
+      </Grid>
+     </Border>
+     <Button Click="PauseClick" Style="{StaticResource IconButton}" AutomationProperties.Name="{DynamicResource Ui.PauseHotkeys}" ToolTip="{DynamicResource Ui.PauseHotkeys}" Name="PauseButton" Margin="7,0,8,0"><StackPanel Orientation="Horizontal"><Path Style="{StaticResource Glyph}" Data="{StaticResource IKeyboard}" Width="19" Height="16"/></StackPanel></Button>
+     <Button Click="AddClick" AutomationProperties.Name="{DynamicResource Ui.AddClips}" ToolTip="{DynamicResource Ui.AddClips}" Name="AddButton" Height="36" Padding="14,0" Background="#363638">
+      <Grid>
+       <StackPanel Name="AddNormal" Orientation="Horizontal">
+        <Path Style="{StaticResource Glyph}" Data="{StaticResource IPlus}" Width="13" Height="13"/>
+        <TextBlock Margin="8,0,0,0" VerticalAlignment="Center" Text="{DynamicResource Ui.AddClips}"/>
+       </StackPanel>
+       <StackPanel Name="AddActive" Orientation="Horizontal" HorizontalAlignment="Center" Visibility="Collapsed">
+        <Path Style="{StaticResource Glyph}" Data="{StaticResource IClose}" Width="11" Height="11"/>
+        <TextBlock Name="AddProgress" Margin="8,0,0,0" VerticalAlignment="Center" Text="{DynamicResource Ui.CancelImport}"/>
+       </StackPanel>
+      </Grid>
+     </Button>
+    </StackPanel>
+   </Grid>
+   <ListBox Grid.Row="3" Name="Rows" Margin="19,0,7,6" Background="Transparent" BorderThickness="0"
+     SelectionChanged="PickRow" ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+     ScrollViewer.CanContentScroll="True" VirtualizingPanel.IsVirtualizing="True" VirtualizingPanel.VirtualizationMode="Recycling"
+     VirtualizingPanel.ScrollUnit="Pixel" HorizontalContentAlignment="Stretch" AutomationProperties.Name="{DynamicResource Ui.Clips}">
+    <ListBox.Template><ControlTemplate TargetType="ListBox">
+     <ScrollViewer Focusable="False" CanContentScroll="True" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Visible">
+      <ItemsPresenter/>
+     </ScrollViewer>
+    </ControlTemplate></ListBox.Template>
+    <ListBox.ItemContainerStyle><Style TargetType="ListBoxItem">
+     <Setter Property="Foreground" Value="#F0F0EE"/>
+     <Setter Property="FocusVisualStyle" Value="{StaticResource FocusOutline}"/>
+     <EventSetter Event="PreviewMouseRightButtonDown" Handler="RightRow"/>
+     <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ListBoxItem">
+      <Border Margin="0,0,0,0" BorderThickness="0,1,0,0" BorderBrush="#303032">
+       <Grid Background="Transparent">
+        <Border x:Name="RowBg" Background="#362925" Opacity="0" CornerRadius="5"/>
+        <Border x:Name="Tint" Background="White" Opacity="0" CornerRadius="5"/>
+        <Border x:Name="Bar" HorizontalAlignment="Left" Width="3" Background="#FF7439" Margin="0,8" CornerRadius="1.5" Opacity="0"/>
+        <ContentPresenter Margin="5,0,7,0"/>
+       </Grid>
+      </Border>
+      <ControlTemplate.Triggers>
+       <Trigger Property="Tag" Value="Menu"><Setter TargetName="Tint" Property="app:Hover.Amount" Value=".075"/></Trigger>
+       <Trigger Property="IsSelected" Value="True"><Setter TargetName="RowBg" Property="app:Hover.Amount" Value="1"/><Setter TargetName="Bar" Property="Opacity" Value="1"/></Trigger>
+       <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Tint" Property="app:Hover.Amount" Value=".04"/></Trigger>
+      </ControlTemplate.Triggers>
+     </ControlTemplate></Setter.Value></Setter>
+    </Style></ListBox.ItemContainerStyle>
+    <ListBox.ItemTemplate><DataTemplate>
+     <Grid Height="51">
+      <Grid.ColumnDefinitions>
+       <ColumnDefinition Width="45"/><ColumnDefinition Width="1.28*"/><ColumnDefinition Width=".85*" MaxWidth="355"/>
+       <ColumnDefinition Width="83"/><ColumnDefinition Width="131"/><ColumnDefinition Width="122"/>
+      </Grid.ColumnDefinitions>
+      <Button Style="{StaticResource IconButton}" HorizontalAlignment="Left" AutomationProperties.Name="{Binding FavoriteAction}" ToolTip="{Binding FavoriteAction}" Click="ToggleFav">
+       <Path Data="{StaticResource IStar}"><Path.Style><Style TargetType="Path" BasedOn="{StaticResource Glyph}">
+        <Setter Property="Stroke" Value="#858586"/><Style.Triggers>
+         <DataTrigger Binding="{Binding Favorite}" Value="True"><Setter Property="Fill" Value="#F3EBDE"/><Setter Property="Stroke" Value="#F3EBDE"/></DataTrigger>
+        </Style.Triggers></Style></Path.Style></Path>
+      </Button>
+      <TextBlock Text="{Binding Name}" ToolTip="{Binding Name}" Grid.Column="1" FontSize="14" FontWeight="SemiBold" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Margin="0,0,16,0"/>
+      <app:WaveView Grid.Column="2" Compact="True" Highlight="{Binding IsSelected,RelativeSource={RelativeSource AncestorType=ListBoxItem}}" SourcePath="{Binding WavePath}" Height="24" Margin="0,0,5,0" IsHitTestVisible="False"/>
+      <TextBlock Grid.Column="3" FontSize="13" FontFamily="{StaticResource Digits}" Text="{Binding ExactLength}" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#C0BFBB"/>
+      <Button Grid.Column="4" Click="AssignClick" HorizontalAlignment="Center" MaxWidth="127"
+              AutomationProperties.Name="{DynamicResource Ui.AssignHotkey}" FontSize="12" Padding="2,0" FontWeight="Normal">
+       <Button.Style>
+        <Style TargetType="Button" BasedOn="{StaticResource GhostButton}">
+         <Setter Property="ToolTip" Value="{Binding KeyText}"/>
+         <Setter Property="Height" Value="32"/>
+         <Style.Triggers>
+          <DataTrigger Binding="{Binding LongKey}" Value="True"><Setter Property="Height" Value="44"/></DataTrigger>
+          <DataTrigger Binding="{Binding Hotkey}" Value="">
+           <Setter Property="ToolTip" Value="{DynamicResource Ui.AssignHotkey}"/>
+          </DataTrigger>
+         </Style.Triggers>
+        </Style>
+       </Button.Style>
+       <Grid>
+        <Border CornerRadius="4" BorderThickness="1,1,1,2" BorderBrush="#505053" Background="#2C2C2F" Padding="6,2">
+         <Border.Style><Style TargetType="Border"><Style.Triggers>
+          <DataTrigger Binding="{Binding Hotkey}" Value=""><Setter Property="Visibility" Value="Collapsed"/></DataTrigger>
+         </Style.Triggers></Style></Border.Style>
+         <Viewbox Stretch="Uniform" StretchDirection="DownOnly" VerticalAlignment="Center" MaxWidth="109">
+          <TextBlock Text="{Binding KeyLines}" TextAlignment="Center" Foreground="#E0DFDC"
+                     LineHeight="15" LineStackingStrategy="BlockLineHeight" Padding="1,0" TextTrimming="None"/>
+         </Viewbox>
+        </Border>
+        <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+         <StackPanel.Style>
+          <Style TargetType="StackPanel">
+           <Setter Property="Visibility" Value="Collapsed"/>
+           <Setter Property="Opacity" Value="0"/>
+           <Style.Triggers>
+            <DataTrigger Binding="{Binding IsMouseOver,RelativeSource={RelativeSource AncestorType=ListBoxItem}}" Value="True">
+             <Setter Property="app:Hover.Amount" Value="1"/>
+            </DataTrigger>
+            <DataTrigger Binding="{Binding IsKeyboardFocusWithin,RelativeSource={RelativeSource AncestorType=ListBoxItem}}" Value="True">
+             <Setter Property="app:Hover.Amount" Value="1"/>
+            </DataTrigger>
+            <DataTrigger Binding="{Binding Hotkey}" Value=""><Setter Property="Visibility" Value="Visible"/></DataTrigger>
+           </Style.Triggers>
+          </Style>
+         </StackPanel.Style>
+         <Path Style="{StaticResource Glyph}" Data="{StaticResource IPlus}" Width="11" Height="11" Margin="0,0,5,0"/>
+         <TextBlock Text="{DynamicResource Ui.Hotkey}"/>
+        </StackPanel>
+       </Grid>
+      </Button>
+      <StackPanel Grid.Column="5" VerticalAlignment="Center" HorizontalAlignment="Right" Orientation="Horizontal">
+       <Button Click="Listen" Style="{StaticResource IconButton}" AutomationProperties.Name="{DynamicResource Ui.Preview}" ToolTip="{DynamicResource Ui.Preview}" Margin="0,0,4,0"><StackPanel Orientation="Horizontal"><Path Style="{StaticResource Glyph}" Data="{StaticResource IHeadphones}" /></StackPanel></Button>
+       <Button Click="Send" Style="{StaticResource IconButton}" AutomationProperties.Name="{DynamicResource Ui.Send}" ToolTip="{DynamicResource Ui.Send}" Margin="0,0,4,0"><StackPanel Orientation="Horizontal"><Path Style="{StaticResource Glyph}" Data="{StaticResource ISend}" /></StackPanel></Button>
+       <Button x:Name="ClipMenu" Click="MenuClick" Style="{StaticResource IconButton}" AutomationProperties.Name="{DynamicResource Ui.ClipMenu}" ToolTip="{DynamicResource Ui.ClipMenu}" ><StackPanel Orientation="Horizontal"><Path Style="{StaticResource Glyph}" Data="{StaticResource IMore}" /></StackPanel></Button>
+      </StackPanel>
+     </Grid>
+    </DataTemplate></ListBox.ItemTemplate>
+   </ListBox>
+   <StackPanel Grid.Row="3" Name="EmptyState" VerticalAlignment="Center" HorizontalAlignment="Center" Visibility="Collapsed">
+    <Canvas x:Name="LibraryIllustration" Width="100" Height="83" Margin="0,0,0,14" HorizontalAlignment="Center" Visibility="Collapsed">
+     <Path Data="M19,17 L54,7 Q59,5 61,10 L74,55 Q75,59 69,61 L30,71 Q25,72 24,67 L14,24 Q13,19 19,17Z"
+           Fill="#27272A" Stroke="#5A5A5E" StrokeThickness="1.5"/>
+     <Path Data="M36,10 H68 L83,25 V70 Q83,76 77,76 H36 Q30,76 30,70 V16 Q30,10 36,10Z M68,10 V20 Q68,25 73,25 H83"
+           Fill="#303033" Stroke="#8D8D90" StrokeThickness="1.6" StrokeLineJoin="Round"/>
+     <Path Data="M40,44 V49 M45,41 V52 M50,36 V57 M55,40 V53 M60,32 V61 M65,37 V56 M70,42 V51 M75,45 V48"
+           Stroke="#FF8047" StrokeThickness="2.6" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+    </Canvas>
+    <Path Name="EmptyIcon" Width="22" Height="22" Style="{StaticResource Glyph}" Stroke="#979798" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+    <TextBlock Name="Empty" FontSize="15" FontWeight="SemiBold" HorizontalAlignment="Center" Foreground="#DDDCD9"/>
+    <Button Name="EmptyAction" Click="EmptyActionClick" HorizontalAlignment="Center" Style="{StaticResource GhostButton}" Padding="10,6" Margin="0,4,0,0" Foreground="#FF996B"/>
+   </StackPanel>
+  </Grid>
+  <Border Name="DragTarget" Grid.Row="1" Margin="19,0,19,19" Background="#F419191B" CornerRadius="8" BorderBrush="#FF8754"
+          BorderThickness="1" IsHitTestVisible="False" Visibility="Collapsed">
+   <StackPanel Name="DropCopy" VerticalAlignment="Center" HorizontalAlignment="Center">
+    <Path Name="DropIcon" Style="{StaticResource Glyph}" Data="{StaticResource IUpload}" Width="30" Height="30" Stroke="#FF8754" StrokeThickness="2" HorizontalAlignment="Center"/>
+    <TextBlock Name="DropTitle" Text="{DynamicResource Ui.DropFiles}" FontWeight="SemiBold" Margin="0,14,0,0" FontSize="19" HorizontalAlignment="Center"/>
+    <TextBlock Name="DropSubtitle" FontSize="14" Foreground="#C6C5C1" Margin="0,6,0,0" MaxWidth="510" TextTrimming="CharacterEllipsis" HorizontalAlignment="Center"/>
+   </StackPanel>
+  </Border>
+  <Grid Name="MenuLayer" Grid.Row="1" Visibility="Collapsed" Background="Transparent" MouseLeftButtonDown="OutsideMenu" MouseRightButtonDown="OutsideMenu">
+   <Canvas Name="MenuCanvas">
+    <Border Name="Flyout" Width="258" Focusable="True" FocusVisualStyle="{x:Null}" BorderThickness="1" BorderBrush="#505052" Background="#2B2B2D" CornerRadius="9" Padding="5" KeyboardNavigation.TabNavigation="Cycle">
+     <Border.Effect><DropShadowEffect Color="Black" ShadowDepth="6" BlurRadius="20" Opacity=".48"/></Border.Effect>
+     <StackPanel Name="MenuItems" KeyboardNavigation.DirectionalNavigation="Cycle">
+      <TextBlock Name="MenuTitle" Foreground="#B7B7B6" FontSize="13" Margin="11,8,9,8" TextTrimming="CharacterEllipsis"/>
+      <Button Click="MenuActionClick" Style="{StaticResource MenuAction}" AutomationProperties.Name="{DynamicResource Ui.EditClip}" Name="EditAction" Tag="edit">
+       <DockPanel Width="222">
+        <TextBlock DockPanel.Dock="Right" FontSize="12" VerticalAlignment="Center" Foreground="#AEAFAF" Text="F2" FontFamily="{StaticResource Digits}"/>
+        <Path Style="{StaticResource Glyph}" Data="{StaticResource IPencil}" />
+        <TextBlock Margin="8,0,0,0" VerticalAlignment="Center" Text="{DynamicResource Ui.EditClip}"/>
+       </DockPanel>
+      </Button>
+      <Button Click="MenuActionClick" Style="{StaticResource MenuAction}" AutomationProperties.Name="{DynamicResource Ui.AssignHotkey}" ToolTip="{DynamicResource Ui.AssignHotkey}" Tag="assign"><StackPanel Orientation="Horizontal"><Path Style="{StaticResource Glyph}" Data="{StaticResource IKeyboard}" /><TextBlock Margin="8,0,0,0" VerticalAlignment="Center" Text="{DynamicResource Ui.AssignHotkey}"/></StackPanel></Button>
+      <Button Click="MenuActionClick" Style="{StaticResource MenuAction}" AutomationProperties.Name="{DynamicResource Ui.Favorite}" ToolTip="{DynamicResource Ui.Favorite}" Tag="fav"><StackPanel Orientation="Horizontal"><Path Style="{StaticResource Glyph}" Data="{StaticResource IStar}" /><TextBlock Margin="8,0,0,0" VerticalAlignment="Center" Name="StarText"/></StackPanel></Button>
+      <Border Height="1" Margin="8,4" Background="#464648"/>
+      <Button Click="MenuActionClick" Style="{StaticResource MenuAction}" AutomationProperties.Name="{DynamicResource Ui.Remove}" ToolTip="{DynamicResource Ui.Remove}" Foreground="#FF9A84" Tag="remove"><StackPanel Orientation="Horizontal"><Path Style="{StaticResource Glyph}" Data="{StaticResource ITrash}" /><TextBlock Margin="8,0,0,0" VerticalAlignment="Center" Text="{DynamicResource Ui.Remove}"/></StackPanel></Button>
+     </StackPanel>
+    </Border>
+   </Canvas>
+  </Grid>
+  <Grid Grid.Row="1" Name="DrawerLayer" Visibility="Collapsed">
+   <Border x:Name="Scrim" Background="#79000000" MouseLeftButtonDown="DismissSheet"/>
+   <Border HorizontalAlignment="Right" Width="400" Name="Drawer" Background="#232324" BorderBrush="#424243" BorderThickness="1,0,0,0"
+           Focusable="True" KeyboardNavigation.IsTabStop="False" FocusVisualStyle="{x:Null}" KeyboardNavigation.TabNavigation="Cycle"/>
+  </Grid>
+  <Grid Name="ConfirmLayer" Background="#93000000" Grid.Row="1" Visibility="Collapsed">
+   <Border Width="380" Background="#29292B" BorderThickness="1" BorderBrush="#49494A" CornerRadius="10" VerticalAlignment="Center" Padding="21" KeyboardNavigation.TabNavigation="Cycle">
+    <StackPanel>
+     <TextBlock Name="ConfirmTitle" FontSize="18" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+     <TextBlock Name="ConfirmName" FontWeight="SemiBold" Margin="0,12,0,0" TextWrapping="Wrap" MaxHeight="100" LineHeight="20" TextTrimming="CharacterEllipsis"/>
+     <TextBlock Name="ConfirmMessage" Foreground="#C5C4C0" Margin="0,10,0,23" TextWrapping="Wrap"/>
+     <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
+      <Button Name="CancelAction" Content="{DynamicResource Ui.Cancel}" Style="{StaticResource GhostButton}" Click="ConfirmClick"/>
+      <Button Name="ConfirmAction" Margin="7,0,0,0" Style="{StaticResource PrimaryButton}" Click="ConfirmClick"/>
+     </StackPanel>
+    </StackPanel>
+   </Border>
+  </Grid>
+  <Grid Name="RawLayer" Grid.Row="1" Background="#99000000" Visibility="Collapsed">
+   <Border Name="RawPanel" Width="424" VerticalAlignment="Center" Background="#28282A" BorderBrush="#4A4A4D" BorderThickness="1" CornerRadius="10" Padding="22,19,22,20"
+           KeyboardNavigation.TabNavigation="Cycle">
+    <StackPanel>
+     <TextBlock Text="{DynamicResource Ui.RawAudio}" FontSize="19" FontWeight="SemiBold"/>
+     <TextBlock Name="RawName" Margin="0,5,0,17" TextTrimming="CharacterEllipsis" Foreground="#C3C3BF"/>
+     <TextBlock Text="{DynamicResource Ui.Encoding}" Margin="0,0,0,6"/>
+     <ComboBox Name="RawCodec" MinHeight="36" AutomationProperties.Name="{DynamicResource Ui.Encoding}" SelectionChanged="RawChanged"/>
+     <Grid Margin="0,14,0,0">
+      <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="14"/><ColumnDefinition/></Grid.ColumnDefinitions>
+      <StackPanel>
+       <TextBlock Text="{DynamicResource Ui.SampleRate}" Margin="0,0,0,6"/>
+       <ComboBox Name="RawRate" MinHeight="36" AutomationProperties.Name="{DynamicResource Ui.SampleRate}" SelectionChanged="RawChanged"/>
+      </StackPanel>
+      <StackPanel Grid.Column="2">
+       <TextBlock Text="{DynamicResource Ui.Channels}" Margin="0,0,0,6"/>
+       <ComboBox Name="RawChannels" MinHeight="36" AutomationProperties.Name="{DynamicResource Ui.Channels}" SelectionChanged="RawChanged"/>
+      </StackPanel>
+     </Grid>
+     <TextBlock Name="RawLength" Margin="0,12,0,19" FontSize="13" Foreground="{StaticResource Sub}"/>
+     <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
+      <Button Name="RawSkip" Click="RawDone" Style="{StaticResource GhostButton}" Content="{DynamicResource Ui.Cancel}"/>
+      <Button Name="RawAccept" Click="RawDone" Style="{StaticResource PrimaryButton}" Content="{DynamicResource Ui.Add}" Margin="8,0,0,0" MinWidth="80"/>
+     </StackPanel>
+    </StackPanel>
+   </Border>
+  </Grid>
+  <Border Grid.Row="1" Name="Toast" Margin="24,0,24,18" MaxWidth="615" Background="#343436" BorderBrush="#525254" BorderThickness="1" Visibility="Collapsed" Padding="13,7,7,7" CornerRadius="7" HorizontalAlignment="Center" VerticalAlignment="Bottom">
+   <DockPanel>
+    <Button Click="HideBanner" Style="{StaticResource IconButton}" AutomationProperties.Name="{DynamicResource Ui.Close}" ToolTip="{DynamicResource Ui.Close}" DockPanel.Dock="Right" Margin="8,0,0,0"><StackPanel Orientation="Horizontal"><Path Style="{StaticResource Glyph}" Data="{StaticResource IClose}" Width="12" Height="12"/></StackPanel></Button>
+    <TextBlock Name="Info" VerticalAlignment="Center" FontSize="13" TextWrapping="Wrap"/>
+   </DockPanel>
+  </Border>
+   <Border Grid.Row="1" Name="TourDrawer" HorizontalAlignment="Right" Width="400" IsHitTestVisible="False"
+           Visibility="Collapsed" Background="#232324" BorderBrush="#424243" BorderThickness="1,0,0,0">
+    <Border.RenderTransform><TranslateTransform x:Name="TourSlide"/></Border.RenderTransform>
+   </Border>
+  </Grid>
+  <app:TourView x:Name="Guide" Visibility="Collapsed"/>
+  </Grid></Border>
+</Window>

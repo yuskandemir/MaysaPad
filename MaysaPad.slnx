@@ -1,0 +1,34 @@
+<Solution>
+  <Project Path="src/MaysaPad.csproj" />
+  <Project Path="codecpack/MaysaPad.CodecPack.csproj" />
+  <Folder Name="/Build/">
+    <File Path="global.json" />
+    <File Path="build.ps1" />
+    <File Path="Build-Setup.ps1" />
+    <File Path="codecpack/PrepareCodec.ps1" />
+    <File Path=".github/workflows/windows.yml" />
+  </Folder>
+  <Folder Name="/Installer/">
+    <File Path="setup/MaysaPad.iss" />
+    <File Path="setup/Prepare-Tools.ps1" />
+    <File Path="setup/Test-Setup.ps1" />
+    <File Path="setup/CableProbe.cs" />
+    <File Path="setup/Draw-Sidebar.ps1" />
+    <File Path="setup/VB-CABLE.txt" />
+  </Folder>
+  <Folder Name="/Documentation/">
+    <File Path="README.md" />
+    <File Path="docs/Build.md" />
+    <File Path="docs/UserGuide.txt" />
+    <File Path="docs/Routing.md" />
+    <File Path="src/README.md" />
+    <File Path="tests/README.md" />
+    <File Path="setup/README.md" />
+    <File Path="experimental/README.md" />
+    <File Path="CONTRIBUTING.md" />
+    <File Path="CHANGELOG.md" />
+    <File Path="LICENSE" />
+    <File Path="THIRD_PARTY.md" />
+    <File Path="SECURITY.md" />
+  </Folder>
+</Solution>

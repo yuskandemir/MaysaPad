@@ -1,0 +1,9 @@
+<Application x:Class="MaysaPad.App" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:loc="clr-namespace:MaysaPad.Localization" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" ShutdownMode="OnMainWindowClose">
+<Application.Resources><ResourceDictionary>
+<ResourceDictionary.MergedDictionaries>
+ <ResourceDictionary Source="Assets/Icons.xaml"/>
+ <ResourceDictionary Source="Theme.xaml"/>
+</ResourceDictionary.MergedDictionaries>
+<loc:PercentageConverter x:Key="Percentage"/>
+</ResourceDictionary></Application.Resources>
+</Application>

@@ -1,0 +1,216 @@
+MaysaPad 1.0.0 for Windows x64
+=============================
+
+A quick sound check
+-------------------
+
+1. Open MaysaPad and select Countdown. Click Preview to hear it on your
+   headphones. The microphone stays closed until you start mixing.
+2. Click Start mixing. Start a short recording in Windows Sound Recorder.
+   Leave the recorder's microphone on Default. If the recorder keeps a
+   specific device selected, choose CABLE Output (VB-Audio Virtual Cable).
+3. Speak, click Send and keep talking. Stop the recording. Click Stop mixing
+   before playing it back. You should hear your voice and the clip together.
+
+The level meter shows what MaysaPad is sending. Only a recording or a
+listener at the other end can confirm that an app receives it.
+
+IMPORTANT  All apps listening to the cable can hear the mix. A game using
+Default can hear your physical microphone again when you stop mixing.
+Use the game's mute control or a hardware mute switch for privacy.
+
+
+Install or upgrade
+------------------
+
+Save your work before installing a driver. If MaysaPad is running, right-click
+its system tray icon and choose Quit MaysaPad. If you just removed VB-CABLE,
+restart Windows first.
+
+1. Open MaysaPad-Setup-1.0.0-win-x64.exe. Review the app folder and click
+   Next. Keep the existing folder when updating. Your library is separate.
+2. Keep Install the VB-CABLE driver selected to send audio to games, chat
+   and recording apps. Setup skips an existing driver. You can also skip
+   the driver to use the library and Preview alone. Click Install.
+3. Windows may ask for administrator permission for the optional driver.
+   When setup verifies a new driver and restores your device choices, a
+   10-second restart countdown appears. Press any key, click Cancel
+   or close the countdown to postpone. Save your work and restart later.
+   If setup asks for a manual restart, follow the instructions on screen.
+   Updating MaysaPad alone does not start a countdown.
+4. Open MaysaPad from Start. If you skipped the driver, quit MaysaPad and
+   run the same installer later to add it.
+
+The portable ZIP includes the app and decoder. Extract it before opening
+MaysaPad.exe. It relies on a separately installed driver for sending.
+Both versions use the same local library and settings. Only run one copy.
+No separate .NET installation is needed.
+
+
+Language and quick tour
+-----------------------
+
+English is the default, even on a PC using another Windows display language.
+Click the gear. At the top of Settings, select Turkish and click Save.
+The interface changes immediately. To switch back, open the gear, select
+English from the same list and click the orange button at the bottom right.
+Cancel discards the change. Device names come from Windows. Custom clip names
+and imported filenames keep their original spelling.
+
+The welcome screen leads to ten short steps. Click Get started, then use
+Next and Back or the arrow keys. Tab moves focus and Enter confirms a choice.
+The tour stops a playing clip. It does not start the microphone, play audio
+or save new device choices. An empty library gets a temporary example.
+Finish, Skip tour or Esc dismisses it. To replay it, open Settings and click
+Quick tour in the lower left. Unsaved settings remain available on return.
+
+
+Your microphone and headphones
+------------------------------
+
+Every launch starts with mixing off. MaysaPad uses your saved device choices
+and tries to fill in missing ones. Start mixing temporarily changes the
+Windows default recording and communication inputs to CABLE Output. If your
+game already has the old microphone open, rejoin the voice channel. Some
+apps keep a fixed input. Select CABLE Output directly in those apps.
+
+Stop mixing restores the inputs MaysaPad changed. If you manually pick a
+different Windows device while mixing, MaysaPad leaves that choice in place.
+If CABLE Output was already the default, your original choice stays in use.
+Choose your physical microphone in Windows to speak with MaysaPad closed.
+
+For manual control, open Settings > Hotkeys and behavior and clear
+Switch audio devices automatically. Under Audio devices > VB-CABLE, choose
+
+    Microphone                Your physical microphone
+    Virtual output            CABLE Input (VB-Audio Virtual Cable)
+    Headphones or speakers    Your physical playback device
+
+Click Save. Select CABLE Output as the microphone in the receiving app.
+Use Refresh after reconnecting a device. Keep both Windows playback defaults
+on headphones or speakers. Using CABLE Input for desktop audio could send
+private sounds into the call. MaysaPad blocks unsafe routes it detects.
+
+Direct microphone is an experimental option. A signed compatible Windows
+component is required and is not included in this release. Keep VB-CABLE
+selected for normal use. The developer test files are for offline testing.
+
+
+Your library
+------------
+
+Click Add clips or drop files onto the window. The file picker includes an
+All files option. MaysaPad checks the content even if an extension is missing
+or incorrect. FFmpeg runs locally and extracts the first audio stream.
+The app keeps a playback copy. It never overwrites the original file.
+
+Supported examples include WAV, MP3, FLAC, M4A (AAC and ALAC), AAC, Ogg,
+Opus, WMA, AIFF, CAF, AU, AMR, WavPack, TTA, MP2, AC3, E-AC3, DTS and W64.
+You can also add local files such as MP4, MOV, MKV and WebM that contain
+a decodable audio stream. Video is discarded. Surround is mixed to stereo.
+
+For raw PCM, match the encoding, sample rate and number of channels used by
+the recorder. Check the calculated length first. If unsure, skip the file.
+Start at low volume when previewing raw recordings.
+
+The maximum file size is 128 MB and the maximum clip length is five minutes.
+Export a shorter section before importing a long recording. Protected media,
+silent videos without an audio track, remote links, playlists and MIDI
+scores are unsupported. Only use files you have permission to play.
+
+During a batch import, the cross beside the counter cancels the remaining
+work. Finished clips stay in the library. Duplicate files are skipped.
+A failed file does not prevent the next one from being processed.
+
+
+Play, search and edit
+---------------------
+
+Select a row to load its waveform. Hover to see a time. Click or drag to
+preview from a point. When the waveform has focus, use the arrow keys to
+move. With a row selected, Space toggles a private preview. Sending always
+starts at the beginning. A new clip replaces the previous one.
+
+    Preview            Hear the clip on your playback device.
+    Send               Mix a clip with your voice while mixing is on.
+    Microphone         Mute or unmute your voice in the mix. Clips still work.
+    Stop               Stop the clip. Your microphone stays on.
+    Stop mixing        End the mix and restore automatic input selections.
+    Keyboard icon      Pause clip hotkeys. Stop controls stay available.
+
+Use headphones to keep local previews out of the microphone. To hear a copy
+when sending, select Let me hear clips I send in Audio devices.
+
+Click the star to add a favorite. Right-click a row, click its three dots
+or press Shift+F10 to open the clip menu. Choose Edit clip or press F2.
+Change the name or volume, preview the result and choose Save. The orange
+mark under the volume slider indicates 100%. Remove affects the library
+copy only.
+
+Ctrl+F focuses search. Type part of a clip name. Search ignores case and
+common accent differences. Enter or Down moves to a result. Click a blank
+area to leave the field without losing the filter. Click the cross inside
+the field to clear it and keep typing. Esc clears search and returns to
+the list.
+
+
+Hotkeys and closing
+-------------------
+
+Choose Assign hotkey, press a function key such as F6 or a combination like
+Ctrl+Alt+1 and save. Delete, Backspace or the small cross clears an assignment.
+Ctrl+F, F2 and Shift+F10 are reserved for library actions.
+
+Clip hotkeys work while mixing is on. Typing in MaysaPad or opening a panel
+pauses them temporarily. You can change these defaults under Settings >
+Hotkeys and behavior.
+
+    Ctrl+Shift+S       Stop the clip and keep your voice live.
+    Ctrl+Shift+X       Stop mixing and restore the previous Windows inputs.
+
+A conflict with an assigned stop control prevents clip hotkeys from starting.
+Resolve the conflict and click Retry, or choose a different key. A control
+that you deliberately leave empty does not block other hotkeys.
+
+By default, closing the window hides it in the system tray. While mixing,
+Keep running leaves the mix live. Stop and hide stops it before minimizing.
+Double-click the tray icon to return or right-click it and choose Quit MaysaPad.
+
+
+Troubleshooting
+---------------
+
+No clip in a game       Check that mixing is on and test with Sound
+                        Recorder. Check the selected input and rejoin voice.
+                        Hold the game's push-to-talk key if required.
+Clips cut off           Check the receiving app's noise suppression, voice
+                        threshold and automatic gain settings.
+Missing microphone      Check Windows microphone privacy settings for desktop
+                        apps. Reconnect the device, refresh and save.
+Hotkey ignored          Check mixing, paused hotkeys and conflicting keys.
+                        Try the hotkey on the desktop first.
+Echo or desktop audio   Play through headphones. Avoid monitoring the same
+                        cable twice through Windows Listen to this device.
+                        Other programs can also write to this cable.
+
+
+Data and removal
+----------------
+
+MaysaPad does not record microphone audio to disk. Quit the app before
+backing up %LOCALAPPDATA%\MaysaPad. Its database stores clip information
+and settings. Sounds holds playback copies. Tools holds the decoder.
+Converted files use about 8.6 MB per minute for mono or 17.3 MB for stereo.
+Temporary recovery files contain device IDs so the app can try to restore
+a route after an interruption. They contain no audio.
+
+To uninstall, quit MaysaPad and choose MaysaPad in Windows Settings > Apps.
+For a portable copy, remove its extracted folder. Both leave your library
+and settings intact. VB-CABLE remains available to other apps. To remove the
+driver, use VB-Audio Virtual Cable in Windows Installed apps and restart.
+Other software using the cable will then need a different input.
+
+VB-CABLE is donationware by VB-Audio Software.
+https://www.vb-cable.com/
+https://vb-audio.com/Services/licensing.htm
+See the licenses folder for the other components, including FFmpeg.

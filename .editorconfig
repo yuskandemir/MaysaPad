@@ -1,0 +1,18 @@
+root = true
+
+[*.{cs,csproj,slnx,xaml,resx,ps1,psm1,cpp,h,md,json,yml}]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+indent_style = space
+indent_size = 4
+trim_trailing_whitespace = true
+
+[*.{csproj,slnx,resx,json,yml}]
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false
+
+[experimental/driver/*.{ps1,psm1}]
+end_of_line = crlf

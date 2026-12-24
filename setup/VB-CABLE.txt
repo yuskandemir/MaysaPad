@@ -1,0 +1,26 @@
+VB-CABLE • VB-Audio Software
+https://www.vb-cable.com/
+https://vb-audio.com/Cable/
+
+MaysaPad Setup includes the original, unmodified standard VB-CABLE
+Windows archive. VB-CABLE is a separate, optional audio driver.
+Read the vendor's terms before you install it.
+
+VB-CABLE is a donationware, all participations are welcome.
+Donations, licenses and distribution terms
+https://vb-audio.com/Services/licensing.htm
+
+Review the section “VB-CABLE Distribution with another product” before
+redistribution. For professional deployments, check whether you need
+to purchase licenses for end users. Other cable editions are excluded.
+
+Driver setup can change your Windows audio devices. Restart Windows
+after installing or removing the driver. Uninstalling MaysaPad leaves
+VB-CABLE installed. To remove VB-CABLE, use its own uninstaller in
+Windows Settings under Installed apps.
+
+Package • VBCABLE_Driver_Pack46.zip
+SHA-256 • BC44E8974191A5A2427D6C979E2DAB08DBB09925F3F435DFA2F0BA3E45B6EB90
+
+MaysaPad Setup was built with Inno Setup.
+https://jrsoftware.org/isinfo.php

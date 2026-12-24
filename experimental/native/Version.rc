@@ -1,0 +1,43 @@
+#include <winver.h>
+#ifdef MAYSA_LAB
+#define MAYSA_NAME "MaysaPadLab"
+#define MAYSA_DESCRIPTION "MaysaPad offline audio test host"
+#define MAYSA_ORIGINAL "MaysaPadLab.exe"
+#define MAYSA_TYPE VFT_APP
+1 ICON "MaysaPad.ico"
+#else
+#define MAYSA_NAME "MaysaPadApo"
+#define MAYSA_DESCRIPTION "MaysaPad Microphone"
+#define MAYSA_ORIGINAL "MaysaPadApo.dll"
+#define MAYSA_TYPE VFT_DLL
+#endif
+
+1 VERSIONINFO
+ FILEVERSION 0,5,0,0
+ PRODUCTVERSION 0,5,0,0
+ FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+ FILEFLAGS VS_FF_PRERELEASE
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE MAYSA_TYPE
+ FILESUBTYPE VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "MaysaPad"
+            VALUE "FileDescription", MAYSA_DESCRIPTION
+            VALUE "FileVersion", "0.5.0.0"
+            VALUE "InternalName", MAYSA_NAME
+            VALUE "LegalCopyright", "MaysaPad"
+            VALUE "OriginalFilename", MAYSA_ORIGINAL
+            VALUE "ProductName", "MaysaPad"
+            VALUE "ProductVersion", "0.5.0.0"
+            VALUE "Comments", "Offline prototype. Not approved for installation."
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
